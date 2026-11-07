@@ -40,13 +40,13 @@
         "fields": [
           { "label": "Amount", "value": "1250.5 USDC" },
           { "label": "Destination", "value": "Arbitrum" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d" },
+          { "label": "Mint recipient", "value": "0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D" },
           { "label": "Max fee", "value": "0.125 USDC" },
           { "label": "Finality", "value": "standard" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" },
           { "label": "Hook data", "value": "0x1234abcd" }
         ],
-        "interpolatedIntent": "Burn 1250.5 USDC to mint to 0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d on Arbitrum",
+        "interpolatedIntent": "Burn 1250.5 USDC to mint to 0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D on Arbitrum",
         "owner": "Circle"
       }
     },
@@ -58,12 +58,12 @@
         "fields": [
           { "label": "Amount", "value": "100 USDC" },
           { "label": "Destination", "value": "Base" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d" },
+          { "label": "Mint recipient", "value": "0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D" },
           { "label": "Max fee", "value": "0 USDC" },
           { "label": "Finality", "value": "standard" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" }
         ],
-        "interpolatedIntent": "Burn 100 USDC to mint to 0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d on Base",
+        "interpolatedIntent": "Burn 100 USDC to mint to 0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D on Base",
         "owner": "Circle"
       }
     },
@@ -75,12 +75,12 @@
         "fields": [
           { "label": "Amount", "value": "42 USDC" },
           { "label": "Destination", "value": "Ethereum" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d" },
+          { "label": "Mint recipient", "value": "0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D" },
           { "label": "Max fee", "value": "0.0042 USDC" },
           { "label": "Finality", "value": "standard" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" }
         ],
-        "interpolatedIntent": "Burn 42 USDC to mint to 0x000000000000000000000000dad77910dbdfde764fc21fcd4e74d71bbaca6d8d on Ethereum",
+        "interpolatedIntent": "Burn 42 USDC to mint to 0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D on Ethereum",
         "owner": "Circle"
       }
     },
@@ -92,12 +92,12 @@
         "fields": [
           { "label": "Amount", "value": "103720.049789 USDC" },
           { "label": "Destination", "value": "HyperEVM" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000fb1898bb5955fdd11704e397104c6a0e0725eb17" },
+          { "label": "Mint recipient", "value": "0xfb1898bB5955FdD11704e397104c6a0e0725EB17" },
           { "label": "Max fee", "value": "0 USDC" },
           { "label": "Finality", "value": "standard" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" }
         ],
-        "interpolatedIntent": "Burn 103720.049789 USDC to mint to 0x000000000000000000000000fb1898bb5955fdd11704e397104c6a0e0725eb17 on HyperEVM",
+        "interpolatedIntent": "Burn 103720.049789 USDC to mint to 0xfb1898bB5955FdD11704e397104c6a0e0725EB17 on HyperEVM",
         "owner": "Circle"
       }
     },
@@ -109,7 +109,7 @@
         "fields": [
           { "label": "Amount", "value": "9210.891722 USDC" },
           { "label": "Destination", "value": "HyperEVM" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000b21d281dedb17ae5b501f6aa8256fe38c4e45757" },
+          { "label": "Mint recipient", "value": "0xb21D281DEdb17AE5B501F6AA8256fe38C4e45757" },
           { "label": "Max fee", "value": "1.173484 USDC" },
           { "label": "Finality", "value": "fast" },
           { "label": "Caller (0 = anyone)", "value": "0x000000000000000000000000b21d281dedb17ae5b501f6aa8256fe38c4e45757" },
@@ -118,7 +118,7 @@
             "value": "0x636374702d666f727761726400000000000000000000000000000000000000183b52efcb7c92d411e7a4db3e204925f097a5b77dffffffff"
           }
         ],
-        "interpolatedIntent": "Burn 9210.891722 USDC to mint to 0x000000000000000000000000b21d281dedb17ae5b501f6aa8256fe38c4e45757 on HyperEVM",
+        "interpolatedIntent": "Burn 9210.891722 USDC to mint to 0xb21D281DEdb17AE5B501F6AA8256fe38C4e45757 on HyperEVM",
         "owner": "Circle"
       }
     },
@@ -127,12 +127,12 @@
       "rawTx": "0x02f9010e0107843b9aca008506fc23ac0083030d409428b5a0e9c621a5badaa536219b3a228c8168cf5d80b8e48e0250ee0000000000000000000000000000000000000000000000000000000005f5e1000000000000000000000000000000000000000000000000000000000000000006000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000000003e8c0",
       "expected": {
         "intent": "Bridge via CCTP",
-        "interpolatedIntent": "Burn 100 USDC to mint to 0x000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5 on Base",
+        "interpolatedIntent": "Burn 100 USDC to mint to 0xac0BeC2AA93c8b06d53d4CFf70C77a21D0749bE5 on Base",
         "owner": "Circle",
         "fields": [
           { "label": "Amount", "value": "100 USDC" },
           { "label": "Destination", "value": "Base" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5" },
+          { "label": "Mint recipient", "value": "0xac0BeC2AA93c8b06d53d4CFf70C77a21D0749bE5" },
           { "label": "Max fee", "value": "0.01 USDC" },
           { "label": "Finality", "value": "fast" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" }
@@ -144,12 +144,12 @@
       "rawTx": "0x02f9017182a4b107843b9aca008506fc23ac0083030d409428b5a0e9c621a5badaa536219b3a228c8168cf5d80b90144779b432d00000000000000000000000000000000000000000000000000000000002625a00000000000000000000000000000000000000000000000000000000000000002000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e58310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007d0000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000041234abcd00000000000000000000000000000000000000000000000000000000c0",
       "expected": {
         "intent": "Bridge via CCTP",
-        "interpolatedIntent": "Burn 2.5 USDC to mint to 0x000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5 on OP Mainnet",
+        "interpolatedIntent": "Burn 2.5 USDC to mint to 0xac0BeC2AA93c8b06d53d4CFf70C77a21D0749bE5 on OP Mainnet",
         "owner": "Circle",
         "fields": [
           { "label": "Amount", "value": "2.5 USDC" },
           { "label": "Destination", "value": "OP Mainnet" },
-          { "label": "Mint recipient", "value": "0x000000000000000000000000ac0bec2aa93c8b06d53d4cff70c77a21d0749be5" },
+          { "label": "Mint recipient", "value": "0xac0BeC2AA93c8b06d53d4CFf70C77a21D0749bE5" },
           { "label": "Max fee", "value": "0 USDC" },
           { "label": "Finality", "value": "standard" },
           { "label": "Caller (0 = anyone)", "value": "0x0000000000000000000000000000000000000000000000000000000000000000" },
