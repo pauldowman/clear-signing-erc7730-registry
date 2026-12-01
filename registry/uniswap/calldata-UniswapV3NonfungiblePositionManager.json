@@ -56,7 +56,7 @@
           },
           { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
         ],
-        "interpolatedIntent": "Collect up to {params.amount0Max} token0 and up to {params.amount1Max} token1 (raw units) owed to position {params.tokenId}, sent to {params.recipient}. The zero address keeps them in this contract, where any caller can sweep them"
+        "interpolatedIntent": "Collect up to {params.amount0Max} token0 and up to {params.amount1Max} token1 (raw units) owed to position {params.tokenId}, sent to {params.recipient}. A recipient of the zero address leaves them in this contract, where any caller can sweep them"
       },
       "createAndInitializePoolIfNecessary(address token0,address token1,uint24 fee,uint160 sqrtPriceX96)": {
         "intent": "Create pool if needed",
