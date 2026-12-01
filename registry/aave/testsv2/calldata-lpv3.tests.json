@@ -7,7 +7,8 @@
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": { "symbol": "WETH", "decimals": 18, "name": "Wrapped Ether" },
       "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": { "symbol": "WBTC", "decimals": 8, "name": "Wrapped BTC" },
       "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": { "symbol": "wstETH", "decimals": 18, "name": "Wrapped liquid staked Ether 2.0" },
-      "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c": { "symbol": "EURC", "decimals": 6, "name": "Euro Coin" }
+      "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c": { "symbol": "EURC", "decimals": 6, "name": "Euro Coin" },
+      "0xba50cd2a20f6da35d788639e581bca8d0b5d4d5f": { "symbol": "USDC", "decimals": 6, "name": "USD Coin" }
     }
   },
   "tests": [
@@ -191,6 +192,60 @@
         "fields": [
           { "label": "Position manager", "value": "0x1C81e8ff21A4cDF9cb8C8Bd7c1c7BB8e9Ac4e3f3" },
           { "label": "User", "value": "0x2c62C80aD86785DD3bfC7B616400A98E1903b672" }
+        ]
+      }
+    },
+    {
+      "description": "Supply - chain 84532",
+      "rawTx": "0xf8ad82021c835b8d8083026588948bab6d1b75f19e9ed9fce8b9bd338844ff79ae2780b884617ba037000000000000000000000000ba50cd2a20f6da35d788639e581bca8d0b5d4d5f00000000000000000000000000000000000000000000000000000000000f4240000000000000000000000000664a1b0da49ee527c173ccccd390b2f99721c51e000000000000000000000000000000000000000000000000000000000000000083014a348080",
+      "txHash": "0x382898f7e29044dfcdc1ae37d7b6049660d561cde8fbb7983b3710075586a7de",
+      "expected": {
+        "intent": "Supply",
+        "owner": "Aave DAO",
+        "fields": [
+          { "label": "Amount to supply", "value": "1 USDC" },
+          { "label": "Collateral recipient", "value": "0x664A1b0da49eE527c173ccCCD390b2f99721c51e" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw - chain 84532",
+      "rawTx": "0x02f88e83014a343283124f80836ddd0083048485948bab6d1b75f19e9ed9fce8b9bd338844ff79ae2780b86469328dec000000000000000000000000ba50cd2a20f6da35d788639e581bca8d0b5d4d5f0000000000000000000000000000000000000000000000000000000000989680000000000000000000000000d451e89fc24248ebbb33e9af928f7db120fd061ec0",
+      "txHash": "0x2012a265808c05f6b34fec19f73d3229a9309eaa36c7de5e90cbd2002c9a4412",
+      "expected": {
+        "intent": "Withdraw",
+        "owner": "Aave DAO",
+        "fields": [
+          { "label": "Amount to withdraw", "value": "10 USDC" },
+          { "label": "To recipient", "value": "0xD451e89fC24248ebbB33e9af928f7db120fD061E" }
+        ]
+      }
+    },
+    {
+      "description": "Borrow - chain 84532",
+      "rawTx": "0x02f8d083014a348205958316e36083af79e08305d5fc948bab6d1b75f19e9ed9fce8b9bd338844ff79ae2780b8a4a415bcad000000000000000000000000ba50cd2a20f6da35d788639e581bca8d0b5d4d5f00000000000000000000000000000000000000000000000000000000002dc6c00000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000057d9f565ee542639e6d3ed2d9018cc581f36846ec0",
+      "txHash": "0xfe9a42d322bb1d9ef48dc21e3fac8210ce058440b8016041550b0d26f59c3c53",
+      "expected": {
+        "intent": "Borrow",
+        "owner": "Aave DAO",
+        "fields": [
+          { "label": "Amount to borrow", "value": "3 USDC" },
+          { "label": "Interest Rate mode", "value": "variable" },
+          { "label": "Debtor", "value": "0x57D9F565eE542639E6d3ed2D9018cC581F36846E" }
+        ]
+      }
+    },
+    {
+      "description": "Repay loan - chain 84532",
+      "rawTx": "0x02f8b183014a348201a6830ef420840309e4a08303af7d948bab6d1b75f19e9ed9fce8b9bd338844ff79ae2780b884573ade81000000000000000000000000ba50cd2a20f6da35d788639e581bca8d0b5d4d5f0000000000000000000000000000000000000000000000000000000005f5e1000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000fcdb54a0a135dd3257cd36260e7aed6bff131a8dc0",
+      "txHash": "0xde24bf25213c73a94c6ddca04776b4c901d2da39ad9e58dd83b0e33d9b985413",
+      "expected": {
+        "intent": "Repay loan",
+        "owner": "Aave DAO",
+        "fields": [
+          { "label": "Amount to repay", "value": "100 USDC" },
+          { "label": "Interest rate mode", "value": "variable" },
+          { "label": "For debt holder", "value": "0xFcDB54A0a135dD3257cd36260e7aed6bff131a8D" }
         ]
       }
     }
