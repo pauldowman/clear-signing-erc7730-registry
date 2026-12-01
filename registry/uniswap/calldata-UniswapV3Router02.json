@@ -53,7 +53,8 @@
             "params": { "types": ["eoa", "contract"], "sources": ["local", "ens"] },
             "visible": "always"
           },
-          { "path": "params.sqrtPriceLimitX96", "label": "Price Limit", "format": "raw", "visible": { "mustMatch": [0] } }
+          { "path": "params.sqrtPriceLimitX96", "label": "Price Limit", "format": "raw", "visible": { "mustMatch": [0] } },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
         ]
       },
       "exactOutputSingle((address tokenIn, address tokenOut, uint24 fee, address recipient, uint256 amountOut, uint256 amountInMaximum, uint160 sqrtPriceLimitX96) params)": {
@@ -83,7 +84,8 @@
             "format": "addressName",
             "params": { "types": ["eoa", "contract"], "sources": ["local", "ens"] }
           },
-          { "path": "params.sqrtPriceLimitX96", "label": "Price Limit", "format": "raw", "visible": { "mustMatch": [0] } }
+          { "path": "params.sqrtPriceLimitX96", "label": "Price Limit", "format": "raw", "visible": { "mustMatch": [0] } },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
         ]
       },
       "swapExactTokensForTokens(uint256 amountIn, uint256 amountOutMin, address[] path, address to)": {
@@ -97,7 +99,8 @@
             "label": "Recipient",
             "format": "addressName",
             "params": { "types": ["eoa", "contract"], "sources": ["local", "ens"] }
-          }
+          },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
         ]
       },
       "swapTokensForExactTokens(uint256 amountOut, uint256 amountInMax, address[] path, address to)": {
@@ -124,7 +127,8 @@
               "sources": ["local", "ens"],
               "senderAddress": ["0x0000000000000000000000000000000000000001"]
             }
-          }
+          },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
         ]
       },
       "multicall(uint256 deadline, bytes[] data)": {
