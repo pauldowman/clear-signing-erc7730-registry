@@ -15,6 +15,7 @@
         { "chainId": 42161, "address": "0x5283BEcEd7ADF6D003225C13896E536f2D4264FF" },
         { "chainId": 43114, "address": "0x2825cE5921538d17cc15Ae00a8B24fF759C6CDaE" },
         { "chainId": 59144, "address": "0x31A239f3e39c5D8BA6B201bA81ed584492Ae960F" },
+        { "chainId": 84532, "address": "0x0568130e794429D2eEBC4dafE18f25Ff1a1ed8b6" },
         { "chainId": 534352, "address": "0xE79Ca44408Dae5a57eA2a9594532f1E84d2edAa4" }
       ]
     }
