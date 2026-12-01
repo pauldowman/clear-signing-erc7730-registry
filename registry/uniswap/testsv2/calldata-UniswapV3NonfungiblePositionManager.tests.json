@@ -18,7 +18,8 @@
         "symbol": "SPCX",
         "decimals": 18
       },
-      "0x5fc5360d0400a0fd4f2af552add042d716f1d168": { "name": "Global Dollar", "symbol": "USDG", "decimals": 6 }
+      "0x5fc5360d0400a0fd4f2af552add042d716f1d168": { "name": "Global Dollar", "symbol": "USDG", "decimals": 6 },
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 }
     },
     "addressNames": {
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "Wrapped Ether",
@@ -489,6 +490,87 @@
           { "label": "Max Token0 (raw)", "value": "340282366920938463463374607431768211455" },
           { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
           { "label": "Recipient", "value": "0x1b212Dd6E2d9E8Ba15cFcF50C4A07d79b603c2E2" }
+        ]
+      }
+    },
+    {
+      "description": "multicall, mint with ETH and refund the rest - chain 42161",
+      "rawTx": "0x02f9029582a4b18213158084017d7840830a492194c36442b4a4522e871399cd717abdd847ab11fe888781e7c091c46e0bb90264ac9650d800000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000001e000000000000000000000000000000000000000000000000000000000000001648831645600000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab1000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e583100000000000000000000000000000000000000000000000000000000000001f4fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffce500fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcecd00000000000000000000000000000000000000000000000000081e7c091c46e0b000000000000000000000000000000000000000000000000000000000c8395340000000000000000000000000000000000000000000000000039a91dbb97800f000000000000000000000000000000000000000000000000000000000a686da7000000000000000000000000d4313fab26f6b8a972c68900d73a9e6258247819000000000000000000000000000000000000000000000000000000006b0e533200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000412210e8a00000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x2a8cbc12177fb1f6587a259e855133c2b0d6e42806c5cac8ea1a21b5851bbb1a",
+      "expected": {
+        "intent": "Batch position actions",
+        "interpolatedIntent": "Send 0.036565086260981259 ETH and run every action below in one transaction; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "ETH Sent", "value": "0.036565086260981259 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Open liquidity position",
+              "fields": [
+                { "label": "Maximum to Add", "value": "0.036565086260981259 WETH" },
+                { "label": "Maximum to Add", "value": "209.950004 USDC" },
+                { "label": "Minimum to Add", "value": "0.016230018838921231 WETH" },
+                { "label": "Minimum to Add", "value": "174.615975 USDC" },
+                { "label": "ETH Sent", "value": "0.036565086260981259 ETH" },
+                { "label": "Pool Fee", "value": "0.05%" },
+                { "label": "Position Recipient", "value": "0xd4313Fab26f6b8A972c68900d73A9E6258247819" },
+                { "label": "Deadline", "value": "2026-12-01 04:55:14Z" },
+                { "label": "Lower Tick", "value": "-203520" },
+                { "label": "Upper Tick", "value": "-201520" }
+              ],
+              "interpolatedIntent": "Add up to 0.036565086260981259 WETH and up to 209.950004 USDC to a new position for 0xd4313Fab26f6b8A972c68900d73A9E6258247819",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Refund leftover ETH",
+              "fields": [{ "label": "ETH Sent", "value": "0.036565086260981259 ETH" }],
+              "interpolatedIntent": "Send the ETH held by this contract to you",
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, increase liquidity with ETH and refund the rest - chain 4663",
+      "rawTx": "0x02f901f68212378217ad0a8401f0e8028305683b9473991a25c818bf1f1128deaab1492d45638de0d388038d3360e4194c11b901c4ac9650d8000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000000c4219f5d170000000000000000000000000000000000000000000000000000000000182ef600000000000000000000000000000000000000000000025b4b42ef4c345508b6000000000000000000000000000000000000000000000000038d3360e4194c1100000000000000000000000000000000000000000000024776afd6fe43bdd8ae000000000000000000000000000000000000000000000000035ec0f2600b2b34000000000000000000000000000000000000000000000000000000006b0e540900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000412210e8a00000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x5da8dc8dbf71dbc4b08e99bfa490948eb34ab4d31ce659e423f32d4aa26fcf93",
+      "expected": {
+        "intent": "Batch position actions",
+        "interpolatedIntent": "Send 0.255917245066726417 ETH and run every action below in one transaction; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "ETH Sent", "value": "0.255917245066726417 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Add to liquidity position",
+              "fields": [
+                { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #1584886" },
+                { "label": "Max Token0 (raw)", "value": "11128809836458741663926" },
+                { "label": "Max Token1 (raw)", "value": "255917245066726417" },
+                { "label": "Min Token0 (raw)", "value": "10763004085577615005870" },
+                { "label": "Min Token1 (raw)", "value": "242843577150548788" },
+                { "label": "ETH Sent", "value": "0.255917245066726417 ETH" },
+                { "label": "Deadline", "value": "2026-12-01 04:58:49Z" }
+              ],
+              "interpolatedIntent": "Add up to 11128809836458741663926 token0 and up to 255917245066726417 token1 (raw units) to position Uniswap V3 Positions NFT-V1 #1584886",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Refund leftover ETH",
+              "fields": [{ "label": "ETH Sent", "value": "0.255917245066726417 ETH" }],
+              "interpolatedIntent": "Send the ETH held by this contract to you",
+              "owner": "Uniswap Labs"
+            }
+          }
         ]
       }
     }
