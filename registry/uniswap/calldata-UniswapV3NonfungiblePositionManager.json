@@ -1,6 +1,18 @@
 {
   "$schema": "../../specs/erc7730-v2.schema.json",
-  "context": { "contract": { "deployments": [{ "chainId": 1, "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88" }] } },
+  "context": {
+    "contract": {
+      "deployments": [
+        { "chainId": 1, "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88" },
+        { "chainId": 10, "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88" },
+        { "chainId": 4663, "address": "0x73991a25C818Bf1f1128dEAaB1492D45638DE0D3" },
+        { "chainId": 8453, "address": "0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1" },
+        { "chainId": 42161, "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88" },
+        { "chainId": 84532, "address": "0x27F971cb582BF9E50F397e4d29a5C7A34f11faA2" },
+        { "chainId": 11155111, "address": "0x1238536071E1c677A632429e3655c799b22cDA52" }
+      ]
+    }
+  },
   "metadata": {
     "owner": "Uniswap Labs",
     "contractName": "Uniswap V3 Positions NFT-V1",

@@ -6,14 +6,32 @@
       "0x951f086a127e280724fd93ccc543f65065afeb5e": { "name": "DAPPOS", "symbol": "DOS", "decimals": 18 },
       "0xdac17f958d2ee523a2206206994597c13d831ec7": { "name": "Tether USD", "symbol": "USDT", "decimals": 6 },
       "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 },
-      "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": { "name": "Wrapped Ether", "symbol": "WETH", "decimals": 18 }
+      "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": { "name": "Wrapped Ether", "symbol": "WETH", "decimals": 18 },
+      "0x0b2c639c533813f4aa9d7837caf62653d097ff85": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 },
+      "0xd4dd9e2f021bb459d5a5f6c24c12fe09c5d45553": { "name": "Frankencoin", "symbol": "ZCHF", "decimals": 18 },
+      "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 },
+      "0xb20000000000000000000016e38fd364d271ba28": { "name": "Anthropic, PBC", "symbol": "ANTc", "decimals": 8 },
+      "0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8": { "name": "Pendle", "symbol": "PENDLE", "decimals": 18 },
+      "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": { "name": "Wrapped Ether", "symbol": "WETH", "decimals": 18 },
+      "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": {
+        "name": "Space Exploration Technologies Corp. Class A Common Stock • Robinhood Token",
+        "symbol": "SPCX",
+        "decimals": 18
+      },
+      "0x5fc5360d0400a0fd4f2af552add042d716f1d168": { "name": "Global Dollar", "symbol": "USDG", "decimals": 6 }
     },
     "addressNames": {
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "Wrapped Ether",
       "0xfbaf91a662971aa71e6edd6d5aa41c4a0ac4d606": "Ephemeral",
       "0x6b175474e89094c44da98b954eedeac495271d0f": "Dai Stablecoin"
     },
-    "nftCollectionNames": { "0xc36442b4a4522e871399cd717abdd847ab11fe88": "Uniswap V3 Positions NFT-V1" }
+    "nftCollectionNames": {
+      "0xc36442b4a4522e871399cd717abdd847ab11fe88": "Uniswap V3 Positions NFT-V1",
+      "0x03a520b32c04bf3beef7beb72e919cf822ed34f1": "Uniswap V3 Positions NFT-V1",
+      "0x73991a25c818bf1f1128deaab1492d45638de0d3": "Uniswap V3 Positions NFT-V1",
+      "0x1238536071e1c677a632429e3655c799b22cda52": "Uniswap V3 Positions NFT-V1",
+      "0x27f971cb582bf9e50f397e4d29a5c7a34f11faa2": "Uniswap V3 Positions NFT-V1"
+    }
   },
   "tests": [
     {
@@ -305,6 +323,173 @@
         "interpolatedIntent": "Send 0 ETH and run every action below in one transaction; if one action fails, the whole transaction reverts",
         "owner": "Uniswap Labs",
         "fields": [{ "label": "ETH Sent", "value": "0 ETH" }]
+      }
+    },
+    {
+      "description": "mint - chain 10",
+      "rawTx": "0x02f9018c0a82165a8203e8821a0a83095c5694c36442b4a4522e871399cd717abdd847ab11fe8880b90164883164560000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85000000000000000000000000d4dd9e2f021bb459d5a5f6c24c12fe09c5d45553000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000430b100000000000000000000000000000000000000000000000000000000000430d90000000000000000000000000000000000000000000000000000000ba8370f30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d41b8798000000000000000000000000000000000000000000000000000000000000000000000000000000000000000032a5fb05b9f5eb0c64f68affcd1c33ebbe763c26000000000000000000000000000000000000000000000000000000006b0e3c30c0",
+      "txHash": "0xb974ebe633cee8bcf909dc76c05c976c7d465ed695feb260a9aca997c84f3261",
+      "expected": {
+        "intent": "Open liquidity position",
+        "interpolatedIntent": "Add up to 50066.820912 USDC and up to 0 ZCHF to a new position for 0x32A5Fb05B9F5eb0C64F68affcD1c33EBbe763C26",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Maximum to Add", "value": "50066.820912 USDC" },
+          { "label": "Maximum to Add", "value": "0 ZCHF" },
+          { "label": "Minimum to Add", "value": "25033.410456 USDC" },
+          { "label": "Minimum to Add", "value": "0 ZCHF" },
+          { "label": "Pool Fee", "value": "0.01%" },
+          { "label": "Position Recipient", "value": "0x32A5Fb05B9F5eb0C64F68affcD1c33EBbe763C26" },
+          { "label": "Deadline", "value": "2026-12-01 03:17:04Z" },
+          { "label": "Lower Tick", "value": "274609" },
+          { "label": "Upper Tick", "value": "274649" }
+        ]
+      }
+    },
+    {
+      "description": "multicall, close a position and open another - chain 8453",
+      "rawTx": "0x02f90491822105820300839896808401312d008309175c9403a520b32c04bf3beef7beb72e919cf822ed34f180b90464ac9650d800000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000001600000000000000000000000000000000000000000000000000000000000000220000000000000000000000000000000000000000000000000000000000000028000000000000000000000000000000000000000000000000000000000000000a40c49ccbe00000000000000000000000000000000000000000000000000000000006668940000000000000000000000000000000000000000000000000000000fbfc1ffb200000000000000000000000000000000000000000000000000000000281cd5070000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006b0e58b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000084fc6f7865000000000000000000000000000000000000000000000000000000000066689400000000000000000000000088888888edab7528ee57ed41159c2f791e32816500000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002442966c68000000000000000000000000000000000000000000000000000000000066689400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000016488316456000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913000000000000000000000000b20000000000000000000016e38fd364d271ba280000000000000000000000000000000000000000000000000000000000002710ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff380000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004e7c41aa0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004e682a0b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000088888888edab7528ee57ed41159c2f791e328165000000000000000000000000000000000000000000000000000000006b0e58b800000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x320d83fbe5ad4248f2ccd9adbaebd75c4fc6bc4942d346f767e1510c2b864a5a",
+      "expected": {
+        "intent": "Batch position actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below in one transaction; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Decrease liquidity",
+              "fields": [
+                { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #6711444" },
+                { "label": "Liquidity to Remove", "value": "67641671602" },
+                { "label": "Min Token0 Due (raw)", "value": "672978183" },
+                { "label": "Min Token1 Due (raw)", "value": "0" },
+                { "label": "Deadline", "value": "2026-12-01 05:18:48Z" }
+              ],
+              "interpolatedIntent": "Remove 67641671602 liquidity from position Uniswap V3 Positions NFT-V1 #6711444: at least 672978183 token0 and 0 token1 (raw units) become owed to the position; nothing is transferred until collect",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Collect from position",
+              "fields": [
+                { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #6711444" },
+                { "label": "Max Token0 (raw)", "value": "340282366920938463463374607431768211455" },
+                { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
+                { "label": "Recipient", "value": "0x88888888EDaB7528ee57Ed41159C2f791e328165" }
+              ],
+              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #6711444, sent to 0x88888888EDaB7528ee57Ed41159C2f791e328165. The zero address keeps them in this contract, where any caller can sweep them",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Burn empty position NFT",
+              "fields": [{ "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #6711444" }],
+              "interpolatedIntent": "Burn empty position NFT Uniswap V3 Positions NFT-V1 #6711444",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Open liquidity position",
+              "fields": [
+                { "label": "Maximum to Add", "value": "1316.766122 USDC" },
+                { "label": "Maximum to Add", "value": "0 ANTc" },
+                { "label": "Minimum to Add", "value": "1315.449355 USDC" },
+                { "label": "Minimum to Add", "value": "0 ANTc" },
+                { "label": "Pool Fee", "value": "1%" },
+                { "label": "Position Recipient", "value": "0x88888888EDaB7528ee57Ed41159C2f791e328165" },
+                { "label": "Deadline", "value": "2026-12-01 05:18:48Z" },
+                { "label": "Lower Tick", "value": "-200" },
+                { "label": "Upper Tick", "value": "0" }
+              ],
+              "interpolatedIntent": "Add up to 1316.766122 USDC and up to 0 ANTc to a new position for 0x88888888EDaB7528ee57Ed41159C2f791e328165",
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "mint - chain 42161",
+      "rawTx": "0x02f9018e82a4b1820e3e8084026305e08307a50994c36442b4a4522e871399cd717abdd847ab11fe8880b90164883164560000000000000000000000000c880f6761f1af8d9aa9c466984b80dab9a8c9e800000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab10000000000000000000000000000000000000000000000000000000000000bb8fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffee378fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffee77400000000000000000000000000000000000000000000000388cb887d4f2533d400000000000000000000000000000000000000000000000000b69fc66d880ac90000000000000000000000000000000000000000000000033477d8d9ab330a7000000000000000000000000000000000000000000000000000a59a8279a5730c000000000000000000000000b35366350146977b30aff345eb7b0c11c24874bf000000000000000000000000000000000000000000000000000000006b0e4ac8c0",
+      "txHash": "0x1ca3156d578312fb00f73e7bd445f2ba9317a95189dcb160ceb8cf6a59097b2f",
+      "expected": {
+        "intent": "Open liquidity position",
+        "interpolatedIntent": "Add up to 65.197354502339245012 PENDLE and up to 0.051404120351312585 WETH to a new position for 0xb35366350146977B30aFf345eb7b0C11C24874BF",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Maximum to Add", "value": "65.197354502339245012 PENDLE" },
+          { "label": "Maximum to Add", "value": "0.051404120351312585 WETH" },
+          { "label": "Minimum to Add", "value": "59.120961062721227376 PENDLE" },
+          { "label": "Minimum to Add", "value": "0.046613256334570252 WETH" },
+          { "label": "Pool Fee", "value": "0.3%" },
+          { "label": "Position Recipient", "value": "0xb35366350146977B30aFf345eb7b0C11C24874BF" },
+          { "label": "Deadline", "value": "2026-12-01 04:19:20Z" },
+          { "label": "Lower Tick", "value": "-72840" },
+          { "label": "Upper Tick", "value": "-71820" }
+        ]
+      }
+    },
+    {
+      "description": "mint - chain 4663",
+      "rawTx": "0x02f9018c82123778808401b48dd0830ade769473991a25c818bf1f1128deaab1492d45638de0d380b90164883164560000000000000000000000004a0e65a3eccec6dbe60ae065f2e7bb85fae35eea0000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000000000000000000000000000000000000000001f4fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc8628fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc979e00000000000000000000000000000000000000000000000009c971b5ea0a05f700000000000000000000000000000000000000000000000000000000014ee26300000000000000000000000000000000000000000000000009372356ec8522020000000000000000000000000000000000000000000000000000000000f638700000000000000000000000009c4f2b3881e64ce16e55f3a0bd013c3300a05260000000000000000000000000000000000000000000000000000000006b0e5297c0",
+      "txHash": "0xcc08a72abd5b6569823e52b8a170af41b385157ca91490db736c3f3a0d5e7db6",
+      "expected": {
+        "intent": "Open liquidity position",
+        "interpolatedIntent": "Add up to 0.705219842789737975 SPCX and up to 21.946979 USDG to a new position for 0x9C4f2b3881e64ce16E55f3A0bD013c3300a05260",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Maximum to Add", "value": "0.705219842789737975 SPCX" },
+          { "label": "Maximum to Add", "value": "21.946979 USDG" },
+          { "label": "Minimum to Add", "value": "0.66403832630274509 SPCX" },
+          { "label": "Minimum to Add", "value": "16.136304 USDG" },
+          { "label": "Pool Fee", "value": "0.05%" },
+          { "label": "Position Recipient", "value": "0x9C4f2b3881e64ce16E55f3A0bD013c3300a05260" },
+          { "label": "Deadline", "value": "2026-12-01 04:52:39Z" },
+          { "label": "Lower Tick", "value": "-227800" },
+          { "label": "Upper Tick", "value": "-223330" }
+        ]
+      }
+    },
+    {
+      "description": "increaseLiquidity - chain 11155111",
+      "rawTx": "0x02f8f083aa36a7468405f5e1008405f5e10c8303b77f941238536071e1c677a632429e3655c799b22cda5280b8c4219f5d1700000000000000000000000000000000000000000000000000000000000396750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc8d979f819910130000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc8d979f81991013000000000000000000000000000000000000000000000000000000006b0d8a0ac0",
+      "txHash": "0xbd2b66c905a283fb99474fca42e325ff24fbd0a9b1049fb489c35ef91faff9aa",
+      "expected": {
+        "intent": "Add to liquidity position",
+        "interpolatedIntent": "Add up to 0 token0 and up to 18198368380603928595 token1 (raw units) to position Uniswap V3 Positions NFT-V1 #235125",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #235125" },
+          { "label": "Max Token0 (raw)", "value": "0" },
+          { "label": "Max Token1 (raw)", "value": "18198368380603928595" },
+          { "label": "Min Token0 (raw)", "value": "0" },
+          { "label": "Min Token1 (raw)", "value": "18198368380603928595" },
+          { "label": "Deadline", "value": "2026-11-30 14:36:58Z" }
+        ]
+      }
+    },
+    {
+      "description": "collect - chain 84532",
+      "rawTx": "0x02f8b083014a34820531830f424083a7d8c083061a809427f971cb582bf9e50f397e4d29a5c7a34f11faa280b884fc6f78650000000000000000000000000000000000000000000000000000000000014d750000000000000000000000001b212dd6e2d9e8ba15cfcf50c4a07d79b603c2e200000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffc0",
+      "txHash": "0x6d5f88ab28af92ef224aac08db58ecb1f6d51bcb849b510caf01d18cb8fc2757",
+      "expected": {
+        "intent": "Collect from position",
+        "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #85365, sent to 0x1b212Dd6E2d9E8Ba15cFcF50C4A07d79b603c2E2. The zero address keeps them in this contract, where any caller can sweep them",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #85365" },
+          { "label": "Max Token0 (raw)", "value": "340282366920938463463374607431768211455" },
+          { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
+          { "label": "Recipient", "value": "0x1b212Dd6E2d9E8Ba15cFcF50C4A07d79b603c2E2" }
+        ]
       }
     }
   ]
