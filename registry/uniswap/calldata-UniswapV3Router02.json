@@ -2,7 +2,17 @@
   "$schema": "../../specs/erc7730-v2.schema.json",
   "context": {
     "$id": "Uniswap v3 Router 2",
-    "contract": { "deployments": [{ "chainId": 1, "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45" }] }
+    "contract": {
+      "deployments": [
+        { "chainId": 1, "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45" },
+        { "chainId": 10, "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45" },
+        { "chainId": 4663, "address": "0xCaf681a66D020601342297493863E78C959E5cb2" },
+        { "chainId": 8453, "address": "0x2626664c2603336E57B271c5C0b26F421741e481" },
+        { "chainId": 42161, "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45" },
+        { "chainId": 84532, "address": "0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4" },
+        { "chainId": 11155111, "address": "0x3bFA4769FB09eefC5a80d6E87c3B9C650f7Ae48E" }
+      ]
+    }
   },
   "metadata": {
     "owner": "Uniswap Labs",
@@ -116,6 +126,31 @@
             }
           }
         ]
+      },
+      "multicall(uint256 deadline, bytes[] data)": {
+        "$id": "multicall",
+        "intent": "Batch swap actions",
+        "fields": [
+          { "path": "deadline", "label": "Deadline", "format": "date", "params": { "encoding": "timestamp" } },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount" },
+          { "path": "data.[]", "label": "Action", "format": "calldata", "params": { "calleePath": "@.to", "amountPath": "@.value" } }
+        ],
+        "interpolatedIntent": "Send {@.value} and run every action below before {deadline}; if one action fails, the whole transaction reverts"
+      },
+      "unwrapWETH9(uint256 amountMinimum, address recipient)": {
+        "$id": "unwrapWETH9",
+        "intent": "Unwrap WETH to ETH",
+        "fields": [
+          { "path": "amountMinimum", "label": "Minimum to Unwrap", "format": "amount" },
+          {
+            "path": "recipient",
+            "label": "Recipient",
+            "format": "addressName",
+            "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] }
+          },
+          { "path": "@.value", "label": "ETH Sent", "format": "amount", "visible": { "ifNotIn": [0] } }
+        ],
+        "interpolatedIntent": "Unwrap the WETH held by this contract, at least {amountMinimum}, and send the ETH to {recipient}"
       }
     }
   }
