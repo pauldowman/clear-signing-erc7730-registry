@@ -16,7 +16,6 @@
   "metadata": {
     "owner": "Uniswap Labs",
     "contractName": "Uniswap V3 Positions NFT-V1",
-    "constants": { "factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984", "WETH9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2" },
     "info": { "url": "https://uniswap.org/" },
     "enums": { "operatorAccess": { "true": "Grant", "false": "Revoke" } }
   },
@@ -328,12 +327,7 @@
       "unwrapWETH9(uint256 amountMinimum,address recipient)": {
         "intent": "Unwrap WETH to ETH",
         "fields": [
-          {
-            "path": "amountMinimum",
-            "label": "Minimum to Unwrap",
-            "format": "tokenAmount",
-            "params": { "token": "$.metadata.constants.WETH9" }
-          },
+          { "path": "amountMinimum", "label": "Minimum to Unwrap", "format": "amount" },
           {
             "path": "recipient",
             "label": "Recipient",

@@ -19,7 +19,8 @@
         "decimals": 18
       },
       "0x5fc5360d0400a0fd4f2af552add042d716f1d168": { "name": "Global Dollar", "symbol": "USDG", "decimals": 6 },
-      "0xaf88d065e77c8cc2239327c5edb3a432268e5831": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 }
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831": { "name": "USD Coin", "symbol": "USDC", "decimals": 6 },
+      "0x779877a7b0d9e8603169ddbd7836e478b4624789": { "name": "ChainLink Token", "symbol": "LINK", "decimals": 18 }
     },
     "addressNames": {
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "Wrapped Ether",
@@ -308,10 +309,10 @@
       "txHash": "0x75e23178ec59ce70d810154ac6247070c2c15f5267bff3c08cc6281e30263eea",
       "expected": {
         "intent": "Unwrap WETH to ETH",
-        "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0 WETH, and send the ETH to 0x467c1D872B7e7cc68121324479f3691bD3052ba8",
+        "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0 ETH, and send the ETH to 0x467c1D872B7e7cc68121324479f3691bD3052ba8",
         "owner": "Uniswap Labs",
         "fields": [
-          { "label": "Minimum to Unwrap", "value": "0 WETH" },
+          { "label": "Minimum to Unwrap", "value": "0 ETH" },
           { "label": "Recipient", "value": "0x467c1D872B7e7cc68121324479f3691bD3052ba8" }
         ]
       }
@@ -568,6 +569,72 @@
               "intent": "Refund leftover ETH",
               "fields": [{ "label": "ETH Sent", "value": "0.255917245066726417 ETH" }],
               "interpolatedIntent": "Send the ETH held by this contract to you",
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, remove liquidity and unwrap WETH to ETH - chain 11155111",
+      "rawTx": "0x02f903b183aa36a712843b9aca00843b9aca0c830b3a07941238536071e1c677a632429e3655c799b22cda5280b90384ac9650d80000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000160000000000000000000000000000000000000000000000000000000000000022000000000000000000000000000000000000000000000000000000000000002a000000000000000000000000000000000000000000000000000000000000000a40c49ccbe000000000000000000000000000000000000000000000000000000000003964400000000000000000000000000000000000000000000000005aa5ea563700ed800000000000000000000000000000000000000000000000099272fefe2f084c00000000000000000000000000000000000000000000000000019286ad0dcce31000000000000000000000000000000000000000000000000000000006b0dc685000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000084fc6f78650000000000000000000000000000000000000000000000000000000000039644000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004449404b7c0000000000000000000000000000000000000000000000000019286ad0dcce310000000000000000000000000cf1a6a9aa615009aab59d309f564f111e269fac000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000064df2ab5bb000000000000000000000000779877a7b0d9e8603169ddbd7836e478b462478900000000000000000000000000000000000000000000000099272fefe2f084c00000000000000000000000000cf1a6a9aa615009aab59d309f564f111e269fac00000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xf362e3d421e94f98edc961a1d26cd2f7bb90b62cbf9b41108a967179c035d958",
+      "expected": {
+        "intent": "Batch position actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below in one transaction; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Decrease liquidity",
+              "fields": [
+                { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #235076" },
+                { "label": "Liquidity to Remove", "value": "408242780661354200" },
+                { "label": "Min Token0 Due (raw)", "value": "11035842119245792448" },
+                { "label": "Min Token1 Due (raw)", "value": "7081313653542449" },
+                { "label": "Deadline", "value": "2026-11-30 18:55:01Z" }
+              ],
+              "interpolatedIntent": "Remove 408242780661354200 liquidity from position Uniswap V3 Positions NFT-V1 #235076: at least 11035842119245792448 token0 and 7081313653542449 token1 (raw units) become owed to the position; nothing is transferred until collect",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Collect from position",
+              "fields": [
+                { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #235076" },
+                { "label": "Max Token0 (raw)", "value": "340282366920938463463374607431768211455" },
+                { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
+                { "label": "Recipient", "value": "0x0000000000000000000000000000000000000000" }
+              ],
+              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #235076, sent to 0x0000000000000000000000000000000000000000. The zero address keeps them in this contract, where any caller can sweep them",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Unwrap WETH to ETH",
+              "fields": [
+                { "label": "Minimum to Unwrap", "value": "0.007081313653542449 ETH" },
+                { "label": "Recipient", "value": "0x0cF1a6a9Aa615009aAb59d309F564f111E269fAC" }
+              ],
+              "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0.007081313653542449 ETH, and send the ETH to 0x0cF1a6a9Aa615009aAb59d309F564f111E269fAC",
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Sweep leftover tokens",
+              "fields": [
+                { "label": "Minimum to Sweep", "value": "11.035842119245792448 LINK" },
+                { "label": "Recipient", "value": "0x0cF1a6a9Aa615009aAb59d309F564f111E269fAC" }
+              ],
+              "interpolatedIntent": "Send the whole token balance held by this contract, at least 11.035842119245792448 LINK, to 0x0cF1a6a9Aa615009aAb59d309F564f111E269fAC",
               "owner": "Uniswap Labs"
             }
           }
