@@ -70,7 +70,7 @@
       "txHash": "0x1b4e6f9e88abba60521ce0081cff06e260e73f572cfb48cea93bfcec6d5eb7e9",
       "expected": {
         "intent": "Collect from position",
-        "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #1192260, sent to 0x2569A55252383793eEB44bb14B75583Ed2e56F53. The zero address keeps them in this contract, where any caller can sweep them",
+        "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #1192260, sent to 0x2569A55252383793eEB44bb14B75583Ed2e56F53. A recipient of the zero address leaves them in this contract, where any caller can sweep them",
         "owner": "Uniswap Labs",
         "fields": [
           { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #1192260" },
@@ -383,7 +383,7 @@
                 { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
                 { "label": "Recipient", "value": "0x88888888EDaB7528ee57Ed41159C2f791e328165" }
               ],
-              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #6711444, sent to 0x88888888EDaB7528ee57Ed41159C2f791e328165. The zero address keeps them in this contract, where any caller can sweep them",
+              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #6711444, sent to 0x88888888EDaB7528ee57Ed41159C2f791e328165. A recipient of the zero address leaves them in this contract, where any caller can sweep them",
               "owner": "Uniswap Labs"
             }
           },
@@ -484,7 +484,7 @@
       "txHash": "0x6d5f88ab28af92ef224aac08db58ecb1f6d51bcb849b510caf01d18cb8fc2757",
       "expected": {
         "intent": "Collect from position",
-        "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #85365, sent to 0x1b212Dd6E2d9E8Ba15cFcF50C4A07d79b603c2E2. The zero address keeps them in this contract, where any caller can sweep them",
+        "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #85365, sent to 0x1b212Dd6E2d9E8Ba15cFcF50C4A07d79b603c2E2. A recipient of the zero address leaves them in this contract, where any caller can sweep them",
         "owner": "Uniswap Labs",
         "fields": [
           { "label": "Position", "value": "Uniswap V3 Positions NFT-V1 #85365" },
@@ -610,7 +610,7 @@
                 { "label": "Max Token1 (raw)", "value": "340282366920938463463374607431768211455" },
                 { "label": "Recipient", "value": "0x0000000000000000000000000000000000000000" }
               ],
-              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #235076, sent to 0x0000000000000000000000000000000000000000. The zero address keeps them in this contract, where any caller can sweep them",
+              "interpolatedIntent": "Collect up to 340282366920938463463374607431768211455 token0 and up to 340282366920938463463374607431768211455 token1 (raw units) owed to position Uniswap V3 Positions NFT-V1 #235076, sent to 0x0000000000000000000000000000000000000000. A recipient of the zero address leaves them in this contract, where any caller can sweep them",
               "owner": "Uniswap Labs"
             }
           },
