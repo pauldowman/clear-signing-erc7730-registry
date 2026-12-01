@@ -9,7 +9,20 @@
       "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c": { "symbol": "SPX", "decimals": 8, "name": "SPX6900" },
       "0xdcee70654261af21c44c093c300ed3bb97b78192": { "symbol": "wOETH", "decimals": 18, "name": "Wrapped OETH" },
       "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": { "symbol": "USDC", "decimals": 6, "name": "USD Coin" },
-      "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6": { "symbol": "WBTC", "decimals": 8, "name": "(PoS) Wrapped BTC" }
+      "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6": { "symbol": "WBTC", "decimals": 8, "name": "(PoS) Wrapped BTC" },
+      "0x4200000000000000000000000000000000000006": { "symbol": "WETH", "decimals": 18, "name": "Wrapped Ether" },
+      "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": { "symbol": "wstETH", "decimals": 18, "name": "Wrapped liquid staked Ether 2.0" },
+      "0x0b2c639c533813f4aa9d7837caf62653d097ff85": { "symbol": "USDC", "decimals": 6, "name": "USD Coin" },
+      "0x5fc5360d0400a0fd4f2af552add042d716f1d168": { "symbol": "USDG", "decimals": 6, "name": "Global Dollar" },
+      "0x63c12667638f2ae6fc6ae09b43d98ec84a8586ea": { "symbol": "wsNET", "decimals": 18, "name": "Wrapped Staked NET" },
+      "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": { "symbol": "SPCX", "decimals": 18, "name": "Space Exploration Technologies Corp. Class A Common Stock • Robinhood Token" },
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831": { "symbol": "USDC", "decimals": 6, "name": "USD Coin" },
+      "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": { "symbol": "WBTC", "decimals": 8, "name": "Wrapped BTC" },
+      "0x004b506865409877c9fa29bfb1eba929984b9bbc": { "symbol": "USDG", "decimals": 6, "name": "Global Dollar" },
+      "0xfdd22ce6d1f66bc0ec89b20bf16ccb6670f55a5a": { "symbol": "thBILL", "decimals": 6, "name": "thBILL" },
+      "0x5bc3ccfc46f9faef5f772789b476a8abf874b6a7": { "symbol": "tUSDC", "decimals": 6, "name": "TRECC Test USDC (testnet)" },
+      "0x86c6d98c9fec6c5cb7deeba917d581e8d1446372": { "symbol": "wstETH", "decimals": 18, "name": "Wrapped liquid staked Ether 2.0" },
+      "0xfff9976782d46cc05630d1f6ebab18b2324d6b14": { "symbol": "WETH", "decimals": 18, "name": "Wrapped Ether" }
     }
   },
   "tests": [
@@ -232,6 +245,502 @@
           { "label": "Assets", "value": "0.0005 WBTC" },
           { "label": "On Behalf", "value": "0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D" },
           { "label": "Receiver", "value": "0xDad77910DbDFdE764fC21FCD4E74D71bBACA6D8D" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 0.000109619743187796 WETH on Morpho Market - chain 10",
+      "rawTx": "0x02f9016c0a05830f4240830f9b5a8303f7a094ce95afbb8ea029495c66020883f87aae8864af9280b90144a99aad8900000000000000000000000042000000000000000000000000000000000000060000000000000000000000001f32b1c2345538c0c6f582fcb022739c4a194ebb0000000000000000000000002c2c8f5438b2d867088cfcc1b2f3de0052a443160000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000d1d507e40be8000000000000000000000000000000000000000000000000000000063b2d5da635400000000000000000000000000000000000000000000000000000000000000000000000000000000000000007cca0c920df3f04755797c918ad6aadce9928e2d00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xdf23ee7412e17397700e0c8cc25467a8fef14d38b82a516965ea741f204456df",
+      "expected": {
+        "intent": "Supply on Morpho Market",
+        "interpolatedIntent": "Supply 0.000109619743187796 WETH (0 shares) for 0x7CCA0C920dF3f04755797c918AD6AadCE9928E2D",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x4200000000000000000000000000000000000006" },
+          { "label": "Collateral Token", "value": "0x1F32b1c2345538c0c6f582fCB022739c4A194Ebb" },
+          { "label": "Oracle", "value": "0x2C2C8F5438b2d867088cfCc1b2f3de0052A44316" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "94.5%" },
+          { "label": "Assets (0 if shares)", "value": "0.000109619743187796 WETH" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x7CCA0C920dF3f04755797c918AD6AadCE9928E2D" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 0.00004857854376194 wstETH as collateral on Morpho Market - chain 10",
+      "rawTx": "0x02f9014c0a81a98203e883013bda83013e6e94ce95afbb8ea029495c66020883f87aae8864af9280b90124238d65790000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff850000000000000000000000001f32b1c2345538c0c6f582fcb022739c4a194ebb00000000000000000000000011b8ea87bf6051265be35df2ac81b32326d47dbf0000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000bef55718ad6000000000000000000000000000000000000000000000000000000002c2e92d83a14000000000000000000000000762aed138cba52637de1269258d87ce5b1d6030400000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xc64536d77737f68e47421af1fe51d0dd3ee27e6b645c93a7c2910542eecd5be0",
+      "expected": {
+        "intent": "Supply Collateral on Morpho Market",
+        "interpolatedIntent": "Supply 0.00004857854376194 wstETH as collateral for 0x762AEd138cBa52637de1269258d87ce5B1D60304",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85" },
+          { "label": "Collateral Token", "value": "0x1F32b1c2345538c0c6f582fCB022739c4A194Ebb" },
+          { "label": "Oracle", "value": "0x11B8EA87bf6051265bE35dF2AC81b32326d47DBF" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets", "value": "0.00004857854376194 wstETH" },
+          { "label": "On Behalf", "value": "0x762AEd138cBa52637de1269258d87ce5B1D60304" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Borrow 18.120097 USDC from Morpho Market - chain 10",
+      "rawTx": "0x02f9014c0a2e830f4240830fe930830319bd94ce95afbb8ea029495c66020883f87aae8864af9280b9012450d8cd4b0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff8500000000000000000000000042000000000000000000000000000000000000060000000000000000000000006475585f7811d03063bf6817306d75f9d9e617350000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000000001147da1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010295a407d7db9d94ff2caf5e1515e268e6ada8b00000000000000000000000010295a407d7db9d94ff2caf5e1515e268e6ada8bc0",
+      "txHash": "0x875dfd53b44db4499cb6c7daf62303af38d7a9e4090c25a9a0d357c077b23c85",
+      "expected": {
+        "intent": "Borrow from Morpho Market",
+        "interpolatedIntent": "Borrow 18.120097 USDC (0 shares) for 0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b to 0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85" },
+          { "label": "Collateral Token", "value": "0x4200000000000000000000000000000000000006" },
+          { "label": "Oracle", "value": "0x6475585f7811d03063bF6817306D75F9D9e61735" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "18.120097 USDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b" },
+          { "label": "Receiver", "value": "0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b" }
+        ]
+      }
+    },
+    {
+      "description": "Repay 31659836185 shares on Morpho Market - chain 10",
+      "rawTx": "0x02f9016c0a30830f4240830ff0668302550294ce95afbb8ea029495c66020883f87aae8864af9280b9014420b76e810000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff8500000000000000000000000042000000000000000000000000000000000000060000000000000000000000006475585f7811d03063bf6817306d75f9d9e617350000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000075f12c31900000000000000000000000010295a407d7db9d94ff2caf5e1515e268e6ada8b00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xec766868101f818b8bdc3a8fdfb4f4e8d37188f5e11d8f427f4731784c8b4274",
+      "expected": {
+        "intent": "Repay on Morpho Market",
+        "interpolatedIntent": "Repay 0 USDC (31659836185 shares) for 0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85" },
+          { "label": "Collateral Token", "value": "0x4200000000000000000000000000000000000006" },
+          { "label": "Oracle", "value": "0x6475585f7811d03063bF6817306D75F9D9e61735" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "0 USDC" },
+          { "label": "Shares (0 if assets)", "value": "31659836185" },
+          { "label": "On Behalf", "value": "0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 452398118419924 shares from Morpho Market - chain 10",
+      "rawTx": "0x02f9014a0a088203e7823ab683029b6294ce95afbb8ea029495c66020883f87aae8864af9280b901245c2bea490000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff8500000000000000000000000042000000000000000000000000000000000000060000000000000000000000006475585f7811d03063bf6817306d75f9d9e617350000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000bef55718ad60000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000019b7425253dd40000000000000000000000000376c240a2575ea8908ca7776c6c2da62ce101670000000000000000000000000376c240a2575ea8908ca7776c6c2da62ce10167c0",
+      "txHash": "0x16b365c551c2f6476b2da48b880f4cdbaa09bcf3b758c8a6f8cd2ef7e4cfc3a6",
+      "expected": {
+        "intent": "Withdraw from Morpho Market",
+        "interpolatedIntent": "Withdraw 0 USDC (452398118419924 shares) for 0x0376C240A2575eA8908cA7776C6c2dA62Ce10167 to 0x0376C240A2575eA8908cA7776C6c2dA62Ce10167",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85" },
+          { "label": "Collateral Token", "value": "0x4200000000000000000000000000000000000006" },
+          { "label": "Oracle", "value": "0x6475585f7811d03063bF6817306D75F9D9e61735" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "0 USDC" },
+          { "label": "Shares (0 if assets)", "value": "452398118419924" },
+          { "label": "On Behalf", "value": "0x0376C240A2575eA8908cA7776C6c2dA62Ce10167" },
+          { "label": "Receiver", "value": "0x0376C240A2575eA8908cA7776C6c2dA62Ce10167" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 0.001254894886804915 WETH collateral from Morpho Market - chain 10",
+      "rawTx": "0x02f9012c0a31830f4240830ff0c88302501c94ce95afbb8ea029495c66020883f87aae8864af9280b901048720316d0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff8500000000000000000000000042000000000000000000000000000000000000060000000000000000000000006475585f7811d03063bf6817306d75f9d9e617350000000000000000000000008cd70a8f399428456b29546bc5dbe10ab6a06ef60000000000000000000000000000000000000000000000000bef55718ad6000000000000000000000000000000000000000000000000000000047551fbf55db300000000000000000000000010295a407d7db9d94ff2caf5e1515e268e6ada8b00000000000000000000000010295a407d7db9d94ff2caf5e1515e268e6ada8bc0",
+      "txHash": "0xb6ec5b6abf28de25d1813c00e2a296d86c47331733f3e090f58ee561f0a03ccd",
+      "expected": {
+        "intent": "Withdraw Collateral from Morpho Market",
+        "interpolatedIntent": "Withdraw 0.001254894886804915 WETH of collateral for 0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b to 0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85" },
+          { "label": "Collateral Token", "value": "0x4200000000000000000000000000000000000006" },
+          { "label": "Oracle", "value": "0x6475585f7811d03063bF6817306D75F9D9e61735" },
+          { "label": "Irm", "value": "0x8cD70A8F399428456b29546BC5dBe10ab6a06ef6" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets", "value": "0.001254894886804915 WETH" },
+          { "label": "On Behalf", "value": "0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b" },
+          { "label": "Receiver", "value": "0x10295a407D7Db9d94ff2CAf5e1515E268E6ada8b" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 124.065539 USDG on Morpho Market - chain 4663",
+      "rawTx": "0x02f901708212372f84026c7bc084026c7bc08302166a949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b90144a99aad890000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000063c12667638f2ae6fc6ae09b43d98ec84a8586ea000000000000000000000000cde9599059f8ae6d6b9f33a0af7877827ec75f160000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa100000000000000000000000000000000000000000000000008ac7230489e800000000000000000000000000000000000000000000000000000000000076517030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a778a8934674148a1bb394439c97124d5f0d030600000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x6e58329507fbade068800496f416cd1297c02ac792e1a0c2bf61f71e0d71b767",
+      "expected": {
+        "intent": "Supply on Morpho Market",
+        "interpolatedIntent": "Supply 124.065539 USDG (0 shares) for 0xa778A8934674148a1Bb394439C97124d5f0d0306",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168" },
+          { "label": "Collateral Token", "value": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA" },
+          { "label": "Oracle", "value": "0xCDE9599059f8Ae6D6B9F33A0aF7877827ec75F16" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets (0 if shares)", "value": "124.065539 USDG" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0xa778A8934674148a1Bb394439C97124d5f0d0306" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 0.979864301038054078 wsNET as collateral on Morpho Market - chain 4663",
+      "rawTx": "0x02f9014e8212378204d080840215e7b08301b524949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b90124238d65790000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000063c12667638f2ae6fc6ae09b43d98ec84a8586ea000000000000000000000000cde9599059f8ae6d6b9f33a0af7877827ec75f160000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa100000000000000000000000000000000000000000000000008ac7230489e80000000000000000000000000000000000000000000000000000d992d63e775aabe000000000000000000000000cce7344970914b6f864a7041462c2ed1c219b89d00000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xa2306fc640785e6fdedc46af14a175e7489c884b1c85e6309c90e2fb18fe50f6",
+      "expected": {
+        "intent": "Supply Collateral on Morpho Market",
+        "interpolatedIntent": "Supply 0.979864301038054078 wsNET as collateral for 0xCCE7344970914B6F864a7041462C2Ed1c219b89d",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168" },
+          { "label": "Collateral Token", "value": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA" },
+          { "label": "Oracle", "value": "0xCDE9599059f8Ae6D6B9F33A0aF7877827ec75F16" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets", "value": "0.979864301038054078 wsNET" },
+          { "label": "On Behalf", "value": "0xCCE7344970914B6F864a7041462C2Ed1c219b89d" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Borrow 1000 USDG from Morpho Market - chain 4663",
+      "rawTx": "0x02f9014e82123782172f808402eb8280830adb54949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b9012450d8cd4b0000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000063c12667638f2ae6fc6ae09b43d98ec84a8586ea000000000000000000000000cde9599059f8ae6d6b9f33a0af7877827ec75f160000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa100000000000000000000000000000000000000000000000008ac7230489e8000000000000000000000000000000000000000000000000000000000003b9aca00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011acd401e769c4ea69bd7bfe2599c41f5d689ce200000000000000000000000011acd401e769c4ea69bd7bfe2599c41f5d689ce2c0",
+      "txHash": "0xbed0717129c8e51c2b1ff1890479a17b1c19cabae49c58b2885f70725c1c27f5",
+      "expected": {
+        "intent": "Borrow from Morpho Market",
+        "interpolatedIntent": "Borrow 1000 USDG (0 shares) for 0x11AcD401E769C4Ea69bd7BfE2599c41f5D689Ce2 to 0x11AcD401E769C4Ea69bd7BfE2599c41f5D689Ce2",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168" },
+          { "label": "Collateral Token", "value": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA" },
+          { "label": "Oracle", "value": "0xCDE9599059f8Ae6D6B9F33A0aF7877827ec75F16" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets (0 if shares)", "value": "1000 USDG" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x11AcD401E769C4Ea69bd7BfE2599c41f5D689Ce2" },
+          { "label": "Receiver", "value": "0x11AcD401E769C4Ea69bd7BfE2599c41f5D689Ce2" }
+        ]
+      }
+    },
+    {
+      "description": "Repay 0.08 SPCX on Morpho Market - chain 4663",
+      "rawTx": "0x02f9016c82123737808401b59f908301fd34949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b9014420b76e810000000000000000000000004a0e65a3eccec6dbe60ae065f2e7bb85fae35eea000000000000000000000000104d8f490916146f9654d161892edcc718410000000000000000000000000000496178e222a6915ef72911a5e7f0e2838572e8a50000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa10000000000000000000000000000000000000000000000000cb2bba6f17b8000000000000000000000000000000000000000000000000000011c37937e0800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b2bf53cae24607ee5576c13c7c8ad33798c6ff7200000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xc2995269feb245de340dafe5f1facda765c2dcdaad4a40f77eeca54804933ce6",
+      "expected": {
+        "intent": "Repay on Morpho Market",
+        "interpolatedIntent": "Repay 0.08 SPCX (0 shares) for 0xB2Bf53cae24607EE5576c13C7c8AD33798c6Ff72",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa" },
+          { "label": "Collateral Token", "value": "0x104D8f490916146F9654D161892eDcC718410000" },
+          { "label": "Oracle", "value": "0x496178E222A6915Ef72911a5e7F0E2838572e8a5" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "91.5%" },
+          { "label": "Assets (0 if shares)", "value": "0.08 SPCX" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0xB2Bf53cae24607EE5576c13C7c8AD33798c6Ff72" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 1.167966 USDG from Morpho Market - chain 4663",
+      "rawTx": "0x02f9014e821237820153808402625a0083024cb8949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b901245c2bea490000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000063c12667638f2ae6fc6ae09b43d98ec84a8586ea000000000000000000000000cde9599059f8ae6d6b9f33a0af7877827ec75f160000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa100000000000000000000000000000000000000000000000008ac7230489e8000000000000000000000000000000000000000000000000000000000000011d25e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000071cc95e8fe313564a5aaf5e1e0f3b7e1e31111a700000000000000000000000071cc95e8fe313564a5aaf5e1e0f3b7e1e31111a7c0",
+      "txHash": "0x0cdbccd964c776eecc51fd7f88129b1e004987452366d33b04e2fada385adaae",
+      "expected": {
+        "intent": "Withdraw from Morpho Market",
+        "interpolatedIntent": "Withdraw 1.167966 USDG (0 shares) for 0x71cC95e8Fe313564a5AAf5e1E0f3B7e1E31111a7 to 0x71cC95e8Fe313564a5AAf5e1E0f3B7e1E31111a7",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168" },
+          { "label": "Collateral Token", "value": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA" },
+          { "label": "Oracle", "value": "0xCDE9599059f8Ae6D6B9F33A0aF7877827ec75F16" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets (0 if shares)", "value": "1.167966 USDG" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x71cC95e8Fe313564a5AAf5e1E0f3B7e1E31111a7" },
+          { "label": "Receiver", "value": "0x71cC95e8Fe313564a5AAf5e1E0f3B7e1E31111a7" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 0.055758702688999564 wsNET collateral from Morpho Market - chain 4663",
+      "rawTx": "0x02f9012d82123781f8808402e581008301ed0e949d53d5e3bd5e8d4cbfa6db1ca238aea02e65101080b901048720316d0000000000000000000000005fc5360d0400a0fd4f2af552add042d716f1d16800000000000000000000000063c12667638f2ae6fc6ae09b43d98ec84a8586ea000000000000000000000000cde9599059f8ae6d6b9f33a0af7877827ec75f160000000000000000000000002bd3d5965b26b51814ac95127b2b80dd6ccc0fa100000000000000000000000000000000000000000000000008ac7230489e800000000000000000000000000000000000000000000000000000c6183ea2ea188c00000000000000000000000080b23b59d3019da27113c05314fe16895b3c640400000000000000000000000080b23b59d3019da27113c05314fe16895b3c6404c0",
+      "txHash": "0x6b346d558962045ed018dae0e9c789262de94d3e30e7d548a0382694defb0754",
+      "expected": {
+        "intent": "Withdraw Collateral from Morpho Market",
+        "interpolatedIntent": "Withdraw 0.055758702688999564 wsNET of collateral for 0x80B23b59d3019DA27113C05314fe16895b3C6404 to 0x80B23b59d3019DA27113C05314fe16895b3C6404",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168" },
+          { "label": "Collateral Token", "value": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA" },
+          { "label": "Oracle", "value": "0xCDE9599059f8Ae6D6B9F33A0aF7877827ec75F16" },
+          { "label": "Irm", "value": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets", "value": "0.055758702688999564 wsNET" },
+          { "label": "On Behalf", "value": "0x80B23b59d3019DA27113C05314fe16895b3C6404" },
+          { "label": "Receiver", "value": "0x80B23b59d3019DA27113C05314fe16895b3C6404" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 838.61695 USDC on Morpho Market - chain 42161",
+      "rawTx": "0x02f9017182a4b182064b8398968084020b85e083023190946c247b1f6182318877311737bac0844baa518f5e80b90144a99aad89000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831000000000000000000000000211cc4dd073734da055fbf44a2b4667d5e5fe5d2000000000000000000000000deb68dd2a482aced6b8c8f828f4d35f245943b7200000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da0000000000000000000000000000000000000000000000000cb2bba6f17b80000000000000000000000000000000000000000000000000000000000031fc4776000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050109ffefd6d07c82ed34776ef6c2bae765fb05600000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xe61769f97676fd1b0f3ccc2d497dd05936c92989d703388152cb9bb48f7d6b0f",
+      "expected": {
+        "intent": "Supply on Morpho Market",
+        "interpolatedIntent": "Supply 838.61695 USDC (0 shares) for 0x50109ffEFd6D07c82Ed34776Ef6C2BaE765Fb056",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831" },
+          { "label": "Collateral Token", "value": "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2" },
+          { "label": "Oracle", "value": "0xdEb68dd2a482acEd6b8C8f828F4d35f245943B72" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "91.5%" },
+          { "label": "Assets (0 if shares)", "value": "838.61695 USDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x50109ffEFd6D07c82Ed34776Ef6C2BaE765Fb056" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 0.0017052 WBTC as collateral on Morpho Market - chain 42161",
+      "rawTx": "0x02f9014c82a4b13980840265e44083016666946c247b1f6182318877311737bac0844baa518f5e80b90124238d6579000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e58310000000000000000000000002f2a2543b76a4166549f7aab2e75bef0aefc5b0f00000000000000000000000088193fcb705d29724a40bb818ecaa47dd5f014d900000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da0000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000000000029a18000000000000000000000000cdf9d33ffbcaeb69520d44fea4b2a7c2a1a3440300000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x61c9becfb99911f51370d9b95c30b3db3842235db290f9c6aee14117290eba37",
+      "expected": {
+        "intent": "Supply Collateral on Morpho Market",
+        "interpolatedIntent": "Supply 0.0017052 WBTC as collateral for 0xcDF9d33FfbcaeB69520D44fEa4b2A7c2a1a34403",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831" },
+          { "label": "Collateral Token", "value": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f" },
+          { "label": "Oracle", "value": "0x88193FcB705d29724A40Bb818eCAA47dD5F014d9" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets", "value": "0.0017052 WBTC" },
+          { "label": "On Behalf", "value": "0xcDF9d33FfbcaeB69520D44fEa4b2A7c2a1a34403" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Borrow 321.997933 USDC from Morpho Market - chain 42161",
+      "rawTx": "0x02f9014e82a4b18205478084026b91608302fa8d946c247b1f6182318877311737bac0844baa518f5e80b9012450d8cd4b000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e58310000000000000000000000005979d7b546e38e414f7e9822514be443a48005290000000000000000000000008e02a9b9cc29d783b2fcb71c3a72651b591cae3100000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da0000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000000013314c6d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000005684c62d677bd30cd093872a1e36968e9ea3b6b50000000000000000000000005684c62d677bd30cd093872a1e36968e9ea3b6b5c0",
+      "txHash": "0x04b56895fb683f2377efec909921532e7966d3e6b72d3f1a04d73ebb479223c0",
+      "expected": {
+        "intent": "Borrow from Morpho Market",
+        "interpolatedIntent": "Borrow 321.997933 USDC (0 shares) for 0x5684c62d677bd30cD093872A1e36968E9ea3B6B5 to 0x5684c62d677bd30cD093872A1e36968E9ea3B6B5",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831" },
+          { "label": "Collateral Token", "value": "0x5979D7b546E38E414F7E9822514be443A4800529" },
+          { "label": "Oracle", "value": "0x8e02a9b9Cc29d783b2fCB71C3a72651B591cae31" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "321.997933 USDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x5684c62d677bd30cD093872A1e36968E9ea3B6B5" },
+          { "label": "Receiver", "value": "0x5684c62d677bd30cD093872A1e36968E9ea3B6B5" }
+        ]
+      }
+    },
+    {
+      "description": "Repay 100000 USDG on Morpho Market - chain 42161",
+      "rawTx": "0x02f9016e82a4b18201d601840262c76183026fcd946c247b1f6182318877311737bac0844baa518f5e80b9014420b76e81000000000000000000000000004b506865409877c9fa29bfb1eba929984b9bbc000000000000000000000000e1b0dc5a21b10f1634fbfbe9976fba2ee2e1c762000000000000000000000000a722399257215e716c8aa084d06e4882580934ee00000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da0000000000000000000000000000000000000000000000000cb2bba6f17b8000000000000000000000000000000000000000000000000000000000174876e80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005afe2414f865cbc5ff4e25979996c5b1252e000200000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xed9444b52df38fae6fd2a82a7ac63a950337a26bb2d037eab8fc6426bf8f0c90",
+      "expected": {
+        "intent": "Repay on Morpho Market",
+        "interpolatedIntent": "Repay 100000 USDG (0 shares) for 0x5AFE2414f865CbC5fF4E25979996c5B1252e0002",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x004B506865409877C9fA29bfb1ebA929984B9bbC" },
+          { "label": "Collateral Token", "value": "0xE1B0dC5A21b10f1634fBfbE9976fBA2Ee2e1c762" },
+          { "label": "Oracle", "value": "0xA722399257215e716C8Aa084D06E4882580934ee" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "91.5%" },
+          { "label": "Assets (0 if shares)", "value": "100000 USDG" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x5AFE2414f865CbC5fF4E25979996c5B1252e0002" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 35000 USDG from Morpho Market - chain 42161",
+      "rawTx": "0x02f9014e82a4b182111d8084017ded708302585c946c247b1f6182318877311737bac0844baa518f5e80b901245c2bea49000000000000000000000000004b506865409877c9fa29bfb1eba929984b9bbc0000000000000000000000004cd5a94a30876320ac65f2e192493ee476f13866000000000000000000000000b208552b3fb132e7276cd08b78b72d1158fdaa1100000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da00000000000000000000000000000000000000000000000008ac7230489e80000000000000000000000000000000000000000000000000000000000826299e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005388a7f24e86c9c9d855a98c2f5a339afa6a3acc0000000000000000000000005388a7f24e86c9c9d855a98c2f5a339afa6a3accc0",
+      "txHash": "0xdb31d6ea64a487fe14166222a37ce4ab2987f71dca132b1a8acf0d75cb51848d",
+      "expected": {
+        "intent": "Withdraw from Morpho Market",
+        "interpolatedIntent": "Withdraw 35000 USDG (0 shares) for 0x5388A7f24e86c9c9D855A98C2F5a339AFA6a3acc to 0x5388A7f24e86c9c9D855A98C2F5a339AFA6a3acc",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x004B506865409877C9fA29bfb1ebA929984B9bbC" },
+          { "label": "Collateral Token", "value": "0x4Cd5A94a30876320ac65F2e192493EE476f13866" },
+          { "label": "Oracle", "value": "0xB208552b3FB132e7276cD08B78b72d1158FDaa11" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "62.5%" },
+          { "label": "Assets (0 if shares)", "value": "35000 USDG" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x5388A7f24e86c9c9D855A98C2F5a339AFA6a3acc" },
+          { "label": "Receiver", "value": "0x5388A7f24e86c9c9D855A98C2F5a339AFA6a3acc" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 14.358899 thBILL collateral from Morpho Market - chain 42161",
+      "rawTx": "0x02f9012e82a4b1820ae9808401bc2ef08302629b946c247b1f6182318877311737bac0844baa518f5e80b901048720316d000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831000000000000000000000000fdd22ce6d1f66bc0ec89b20bf16ccb6670f55a5a0000000000000000000000008e66f244f05277aae16e1b5a586d742df932f15700000000000000000000000066f30587fb8d4206918deb78eca7d5ebbafd06da0000000000000000000000000000000000000000000000000d1d507e40be80000000000000000000000000000000000000000000000000000000000000db19730000000000000000000000001bba15127f9fd12a20e0e8c3a1e9c88245452ef30000000000000000000000001bba15127f9fd12a20e0e8c3a1e9c88245452ef3c0",
+      "txHash": "0x7ae3017df715a8025af7703968ad8462cf2d1c24dd42343c9ec2fc872be058ac",
+      "expected": {
+        "intent": "Withdraw Collateral from Morpho Market",
+        "interpolatedIntent": "Withdraw 14.358899 thBILL of collateral for 0x1BBA15127f9FD12a20E0e8C3a1e9C88245452Ef3 to 0x1BBA15127f9FD12a20E0e8C3a1e9C88245452Ef3",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831" },
+          { "label": "Collateral Token", "value": "0xfDD22Ce6D1F66bc0Ec89b20BF16CcB6670F55A5a" },
+          { "label": "Oracle", "value": "0x8e66f244F05277aAE16E1B5a586d742df932f157" },
+          { "label": "Irm", "value": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA" },
+          { "label": "Liquidation LTV", "value": "94.5%" },
+          { "label": "Assets", "value": "14.358899 thBILL" },
+          { "label": "On Behalf", "value": "0x1BBA15127f9FD12a20E0e8C3a1e9C88245452Ef3" },
+          { "label": "Receiver", "value": "0x1BBA15127f9FD12a20E0e8C3a1e9C88245452Ef3" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 117509.623636 tUSDC on Morpho Market - chain 11155111",
+      "rawTx": "0x02f9016b83aa36a78205e9021283020a5f94d011ee229e7459ba1ddd22631ef7bf528d424a1480b90144a99aad890000000000000000000000005bc3ccfc46f9faef5f772789b476a8abf874b6a700000000000000000000000014a1ac8bc6b44045f7ad84d1c44b4d86ad49e54300000000000000000000000046d793e688d9cfac7edba9e2af9e00272f57c6a00000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000001b5c1e8f540000000000000000000000000000000000000000000000000000000000000000000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac48800000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x8cbf69e7f55e71b5fafafb5971c6830dd63f0e36623b8411ce64216338ecf75f",
+      "expected": {
+        "intent": "Supply on Morpho Market",
+        "interpolatedIntent": "Supply 117509.623636 tUSDC (0 shares) for 0x994538eC6f905eBAfa356ef46f230E77501ac488",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5Bc3ccFc46f9faEf5F772789b476a8aBf874b6A7" },
+          { "label": "Collateral Token", "value": "0x14A1ac8bC6b44045f7AD84d1c44b4d86Ad49e543" },
+          { "label": "Oracle", "value": "0x46D793e688d9Cfac7edBa9E2af9e00272F57C6a0" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "117509.623636 tUSDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Supply 5232.558139534883720932 wstETH as collateral on Morpho Market - chain 11155111",
+      "rawTx": "0x02f9015183aa36a782012783989680839896a4830c1f4794d011ee229e7459ba1ddd22631ef7bf528d424a1480b90124238d65790000000000000000000000005a316865f2c9c261ad1b254c46788b6356d2f13500000000000000000000000086c6d98c9fec6c5cb7deeba917d581e8d144637200000000000000000000000030f5eef1c1eea82aff773db1490976cd352d7b8a0000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad6000000000000000000000000000000000000000000000000011ba854e0a033988ee400000000000000000000000039fd327e35f67b054c70d4f174c5fe6f537fb71000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x7cb177b282ae6759c770ecb53fc4d96aba009e7733c5c9c259a699f69f4c25db",
+      "expected": {
+        "intent": "Supply Collateral on Morpho Market",
+        "interpolatedIntent": "Supply 5232.558139534883720932 wstETH as collateral for 0x39Fd327E35F67b054C70d4F174C5fE6F537fb710",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5A316865F2C9c261aD1B254C46788b6356d2F135" },
+          { "label": "Collateral Token", "value": "0x86c6D98C9FEC6c5cB7DeeBa917D581E8d1446372" },
+          { "label": "Oracle", "value": "0x30F5EeF1C1eeA82afF773Db1490976Cd352D7B8A" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets", "value": "5232.558139534883720932 wstETH" },
+          { "label": "On Behalf", "value": "0x39Fd327E35F67b054C70d4F174C5fE6F537fb710" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Borrow 14183.052322 tUSDC from Morpho Market - chain 11155111",
+      "rawTx": "0x02f9014b83aa36a78205f4021283021a7694d011ee229e7459ba1ddd22631ef7bf528d424a1480b9012450d8cd4b0000000000000000000000005bc3ccfc46f9faef5f772789b476a8abf874b6a700000000000000000000000014a1ac8bc6b44045f7ad84d1c44b4d86ad49e54300000000000000000000000046d793e688d9cfac7edba9e2af9e00272f57c6a00000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad60000000000000000000000000000000000000000000000000000000000034d6034220000000000000000000000000000000000000000000000000000000000000000000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac488000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac488c0",
+      "txHash": "0xc3134dafb8f76e1c0c9968fa111fdd3b24de7ad3db6d6c695bbce6793f1e0636",
+      "expected": {
+        "intent": "Borrow from Morpho Market",
+        "interpolatedIntent": "Borrow 14183.052322 tUSDC (0 shares) for 0x994538eC6f905eBAfa356ef46f230E77501ac488 to 0x994538eC6f905eBAfa356ef46f230E77501ac488",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5Bc3ccFc46f9faEf5F772789b476a8aBf874b6A7" },
+          { "label": "Collateral Token", "value": "0x14A1ac8bC6b44045f7AD84d1c44b4d86Ad49e543" },
+          { "label": "Oracle", "value": "0x46D793e688d9Cfac7edBa9E2af9e00272F57C6a0" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "14183.052322 tUSDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" },
+          { "label": "Receiver", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" }
+        ]
+      }
+    },
+    {
+      "description": "Repay 8814.872766 tUSDC on Morpho Market - chain 11155111",
+      "rawTx": "0x02f9016b83aa36a78205f5021483020a4694d011ee229e7459ba1ddd22631ef7bf528d424a1480b9014420b76e810000000000000000000000005bc3ccfc46f9faef5f772789b476a8abf874b6a700000000000000000000000014a1ac8bc6b44045f7ad84d1c44b4d86ad49e54300000000000000000000000072543ee5612ff705e46d93f251b94fc8278732b80000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad60000000000000000000000000000000000000000000000000000000000020d6848be0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac48800000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xdc0739edb847e41cea030fa522ebbe7c17c640d51cd47f57037bdb0e3a056316",
+      "expected": {
+        "intent": "Repay on Morpho Market",
+        "interpolatedIntent": "Repay 8814.872766 tUSDC (0 shares) for 0x994538eC6f905eBAfa356ef46f230E77501ac488",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5Bc3ccFc46f9faEf5F772789b476a8aBf874b6A7" },
+          { "label": "Collateral Token", "value": "0x14A1ac8bC6b44045f7AD84d1c44b4d86Ad49e543" },
+          { "label": "Oracle", "value": "0x72543ee5612ff705e46d93F251b94FC8278732b8" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "8814.872766 tUSDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" },
+          { "label": "Data", "value": "0x" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 35717.039082 tUSDC from Morpho Market - chain 11155111",
+      "rawTx": "0x02f9014b83aa36a78205f302128302047994d011ee229e7459ba1ddd22631ef7bf528d424a1480b901245c2bea490000000000000000000000005bc3ccfc46f9faef5f772789b476a8abf874b6a700000000000000000000000014a1ac8bc6b44045f7ad84d1c44b4d86ad49e54300000000000000000000000046d793e688d9cfac7edba9e2af9e00272f57c6a00000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad600000000000000000000000000000000000000000000000000000000000850e6c3ea0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac488000000000000000000000000994538ec6f905ebafa356ef46f230e77501ac488c0",
+      "txHash": "0xbb4b6fbbb89ab3e5e1ba1fb54311222859eb32215bbc1978e06c4e15412e6ad3",
+      "expected": {
+        "intent": "Withdraw from Morpho Market",
+        "interpolatedIntent": "Withdraw 35717.039082 tUSDC (0 shares) for 0x994538eC6f905eBAfa356ef46f230E77501ac488 to 0x994538eC6f905eBAfa356ef46f230E77501ac488",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x5Bc3ccFc46f9faEf5F772789b476a8aBf874b6A7" },
+          { "label": "Collateral Token", "value": "0x14A1ac8bC6b44045f7AD84d1c44b4d86Ad49e543" },
+          { "label": "Oracle", "value": "0x46D793e688d9Cfac7edBa9E2af9e00272F57C6a0" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets (0 if shares)", "value": "35717.039082 tUSDC" },
+          { "label": "Shares (0 if assets)", "value": "0" },
+          { "label": "On Behalf", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" },
+          { "label": "Receiver", "value": "0x994538eC6f905eBAfa356ef46f230E77501ac488" }
+        ]
+      }
+    },
+    {
+      "description": "Withdraw 0.002 WETH collateral from Morpho Market - chain 11155111",
+      "rawTx": "0x02f9012983aa36a77302248301ab3194d011ee229e7459ba1ddd22631ef7bf528d424a1480b901048720316d00000000000000000000000053ab1b8a5626d56e22e63d662dad6e8d173bd9fc000000000000000000000000fff9976782d46cc05630d1f6ebab18b2324d6b140000000000000000000000002dffd4664647b6d372bae03552f7f73dbf0c7e940000000000000000000000008c5ddcd3f601c91d1bf51c8ec26066010acaba7c0000000000000000000000000000000000000000000000000bef55718ad6000000000000000000000000000000000000000000000000000000071afd498d00000000000000000000000000003f2dacd82ff4f0a7a3ae1dcb7ea4d1d90afaa3050000000000000000000000003f2dacd82ff4f0a7a3ae1dcb7ea4d1d90afaa305c0",
+      "txHash": "0xbef137b03a2e9347e9c6a414a388f6acf7ee185b15de3e4b729455783036fa42",
+      "expected": {
+        "intent": "Withdraw Collateral from Morpho Market",
+        "interpolatedIntent": "Withdraw 0.002 WETH of collateral for 0x3f2DACd82ff4F0A7a3ae1Dcb7Ea4d1d90aFaA305 to 0x3f2DACd82ff4F0A7a3ae1Dcb7Ea4d1d90aFaA305",
+        "owner": "Morpho DAO",
+        "fields": [
+          { "label": "Loan Token", "value": "0x53ab1b8A5626d56E22e63D662dad6e8d173BD9FC" },
+          { "label": "Collateral Token", "value": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14" },
+          { "label": "Oracle", "value": "0x2dFFD4664647b6d372bAE03552F7F73Dbf0c7e94" },
+          { "label": "Irm", "value": "0x8C5dDCD3F601c91D1BF51c8ec26066010ACAbA7c" },
+          { "label": "Liquidation LTV", "value": "86%" },
+          { "label": "Assets", "value": "0.002 WETH" },
+          { "label": "On Behalf", "value": "0x3f2DACd82ff4F0A7a3ae1Dcb7Ea4d1d90aFaA305" },
+          { "label": "Receiver", "value": "0x3f2DACd82ff4F0A7a3ae1Dcb7Ea4d1d90aFaA305" }
         ]
       }
     }
