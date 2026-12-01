@@ -232,7 +232,8 @@
                 { "label": "Send", "value": "0.001228862922300279 WETH" },
                 { "label": "Minimum to Receive", "value": "4993.053524144108743743 WINSTON" },
                 { "label": "Uniswap fee", "value": "1%" },
-                { "label": "Beneficiary", "value": "0xD1fE635792C81ADB6E658810Da571Cc8F23909ac" }
+                { "label": "Beneficiary", "value": "0xD1fE635792C81ADB6E658810Da571Cc8F23909ac" },
+                { "label": "ETH Sent", "value": "0.001228862922300279 ETH" }
               ],
               "owner": "Uniswap Labs"
             }
@@ -298,7 +299,8 @@
                 { "label": "Send", "value": "0.001 WETH" },
                 { "label": "Minimum to Receive", "value": "39.789055 USDC" },
                 { "label": "Uniswap fee", "value": "0.05%" },
-                { "label": "Beneficiary", "value": "0xF9F537848a21C4BAeBe200eb482F56D15ad59f0f" }
+                { "label": "Beneficiary", "value": "0xF9F537848a21C4BAeBe200eb482F56D15ad59f0f" },
+                { "label": "ETH Sent", "value": "0.001 ETH" }
               ],
               "owner": "Uniswap Labs"
             }
