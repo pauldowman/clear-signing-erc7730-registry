@@ -6,7 +6,19 @@
       "0xb5d730d442e1d5b119fb4e5c843c48a64202ef92": { "decimals": 18, "name": "Sabai Ecoverse Token", "symbol": "SABAI" },
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": { "decimals": 18, "name": "Wrapped Ether", "symbol": "WETH" },
       "0xdac17f958d2ee523a2206206994597c13d831ec7": { "decimals": 6, "name": "Tether USD", "symbol": "USDT" },
-      "0x4a220e6096b25eadb88358cb44068a3248254675": { "decimals": 18, "name": "Quant", "symbol": "QNT" }
+      "0x4a220e6096b25eadb88358cb44068a3248254675": { "decimals": 18, "name": "Quant", "symbol": "QNT" },
+      "0xa26d64530e6666df346812fdd19c487f0e3bc7c5": { "decimals": 18, "name": "JELLYFISH_R3C", "symbol": "JELLYFISH_R3C" },
+      "0xcc2da70c4c06c6bfd04a1c60c51d94286ad1cee1": { "decimals": 18, "name": "JELLYFISH_D_R3C", "symbol": "JELLYFISH_D_R3C" },
+      "0x4200000000000000000000000000000000000006": { "decimals": 18, "name": "Wrapped Ether", "symbol": "WETH" },
+      "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": { "decimals": 6, "name": "USD Coin", "symbol": "USDC" },
+      "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": { "decimals": 18, "name": "Wrapped Ether", "symbol": "WETH" },
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831": { "decimals": 6, "name": "USD Coin", "symbol": "USDC" },
+      "0x0bd7d308f8e1639fab988df18a8011f41eacad73": { "decimals": 18, "name": "WETH", "symbol": "WETH" },
+      "0xcec185eb182c47d1ba1efc84e6959e18cd620be4": { "decimals": 8, "name": "Coinbase Wrapped BTC", "symbol": "cbBTC" },
+      "0x9917742a80fc3b1eb6c44c86d42f2fd20883c037": { "decimals": 18, "name": "Winstoncoin", "symbol": "WINSTON" },
+      "0x1c7d4b196cb0c7b01d743fbc6116a902379c7238": { "decimals": 6, "name": "USDC", "symbol": "USDC" },
+      "0xfff9976782d46cc05630d1f6ebab18b2324d6b14": { "decimals": 18, "name": "Wrapped Ether", "symbol": "WETH" },
+      "0xba50cd2a20f6da35d788639e581bca8d0b5d4d5f": { "decimals": 6, "name": "USD Coin", "symbol": "USDC" }
     }
   },
   "tests": [
@@ -90,6 +102,246 @@
           { "label": "Amount to Receive", "value": "1000 USDT" },
           { "label": "Maximum to Send", "value": "Unlimited WETH" },
           { "label": "Recipient", "value": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045" }
+        ]
+      }
+    },
+    {
+      "description": "swap - chain 10",
+      "rawTx": "0x02f9010d0a82113b830f4240831eb8dc830313189468b3465833fb72a70ecdf485e0e4c7bd8665fc4580b8e404e45aaf000000000000000000000000a26d64530e6666df346812fdd19c487f0e3bc7c5000000000000000000000000cc2da70c4c06c6bfd04a1c60c51d94286ad1cee100000000000000000000000000000000000000000000000000000000000000640000000000000000000000009f4c15a1ef11586a395ba32e234bd3689e17728a000000000000000000000000000000000000000000000008ff0294276618e1c0000000000000000000000000000000000000000000000018c603cfd63d9481df0000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x1158bc0e595156e8101ba0ee2c9e41bbe62a41a005fd3e7c081b409bcd1cccce",
+      "expected": {
+        "intent": "swap",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Send", "value": "165.949364916239 JELLYFISH_R3C" },
+          { "label": "Minimum to Receive", "value": "456.990334332532195807 JELLYFISH_D_R3C" },
+          { "label": "Uniswap fee", "value": "0.01%" },
+          { "label": "Beneficiary", "value": "0x9F4C15a1eF11586A395BA32E234bd3689e17728a" }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap before a deadline - chain 8453",
+      "rawTx": "0x02f901ce82210515830f424083a7d8c083027c6e942626664c2603336e57b271c5c0b26f421741e48180b901a45ae401dc000000000000000000000000000000000000000000000000000000006b0e53d800000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000e404e45aaf000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913000000000000000000000000420000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000001f40000000000000000000000007e0fbecba4a60219d9c3cfe702273de1e05e586100000000000000000000000000000000000000000000000000000000011026fe00000000000000000000000000000000000000000000000000251cf6276268c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x362ea95d5b9dd3053a93b994197b4318a85839517b182022947dc6d146606a18",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below before 2026-12-01 04:58:00Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-12-01 04:58:00Z" },
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "17.835774 USDC" },
+                { "label": "Minimum to Receive", "value": "0.010446417686587592 WETH" },
+                { "label": "Uniswap fee", "value": "0.05%" },
+                { "label": "Beneficiary", "value": "0x7E0FBecbA4A60219d9C3cfe702273dE1e05E5861" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap then unwrap WETH to ETH - chain 42161",
+      "rawTx": "0x02f9026e82a4b18221a8808403986130830428d39468b3465833fb72a70ecdf485e0e4c7bd8665fc4580b902445ae401dc000000000000000000000000000000000000000000000000000000006b0e4c0b000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000016000000000000000000000000000000000000000000000000000000000000000e404e45aaf000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e583100000000000000000000000082af49447d8a07e3bd95bd0d56f35241523fbab100000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000017d56b9000000000000000000000000000000000000000000000000003406f604f42c06000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004449404b7c000000000000000000000000000000000000000000000000003406f604f42c0600000000000000000000000007c8d6cb15a4baf84f9bd20638f8d719d97a1be100000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x3c7c0d129aae7a7a970848ea28c18544dda6fe69db59e8083716f115dd6fa9ed",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below before 2026-12-01 04:24:43Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-12-01 04:24:43Z" },
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "24.991417 USDC" },
+                { "label": "Minimum to Receive", "value": "0.014644352503786502 WETH" },
+                { "label": "Uniswap fee", "value": "0.05%" },
+                { "label": "Beneficiary", "value": "0x0000000000000000000000000000000000000002" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Unwrap WETH to ETH",
+              "fields": [
+                { "label": "Minimum to Unwrap", "value": "0.014644352503786502 ETH" },
+                { "label": "Recipient", "value": "0x07c8d6cB15a4BaF84F9Bd20638F8d719D97A1be1" }
+              ],
+              "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0.014644352503786502 ETH, and send the ETH to 0x07c8d6cB15a4BaF84F9Bd20638F8d719D97A1be1",
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap before a deadline - chain 4663",
+      "rawTx": "0x02f901d2821237824a3f84018fd2b084018fd2b08304295e94caf681a66d020601342297493863e78c959e5cb280b901a45ae401dc000000000000000000000000000000000000000000000000000000006b0e4f1700000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000e404e45aaf0000000000000000000000000bd7d308f8e1639fab988df18a8011f41eacad73000000000000000000000000cec185eb182c47d1ba1efc84e6959e18cd620be400000000000000000000000000000000000000000000000000000000000001f400000000000000000000000098f0f120de21a90f220b0027a9c70029df9bbde4000000000000000000000000000000000000000000000000070f5df01fd78d44000000000000000000000000000000000000000000000000000000000015cfc0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xc736aa401be0dd06f25946b406ac977dd9da19dd7ece915c8ad0852b8a10f3ec",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below before 2026-12-01 04:37:43Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-12-01 04:37:43Z" },
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "0.5087285688239097 WETH" },
+                { "label": "Minimum to Receive", "value": "0.0142944 cbBTC" },
+                { "label": "Uniswap fee", "value": "0.05%" },
+                { "label": "Beneficiary", "value": "0x98F0f120de21a90f220B0027a9c70029Df9BBde4" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap ETH sent with the call - chain 4663",
+      "rawTx": "0x02f901d38212370b0184026382e18303526d94caf681a66d020601342297493863e78c959e5cb287045da4f1f61b77b901a45ae401dc000000000000000000000000000000000000000000000000000000006b0e4e2200000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000e404e45aaf0000000000000000000000000bd7d308f8e1639fab988df18a8011f41eacad730000000000000000000000009917742a80fc3b1eb6c44c86d42f2fd20883c0370000000000000000000000000000000000000000000000000000000000002710000000000000000000000000d1fe635792c81adb6e658810da571cc8f23909ac00000000000000000000000000000000000000000000000000045da4f1f61b7700000000000000000000000000000000000000000000010eac898de0b1e62c3f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xac5d9f9c2ee59ef4c81d77b65a9f4e311de289bd1f75f3b2c38848619631a09e",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0.001228862922300279 ETH and run every action below before 2026-12-01 04:33:38Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-12-01 04:33:38Z" },
+          { "label": "ETH Sent", "value": "0.001228862922300279 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "0.001228862922300279 WETH" },
+                { "label": "Minimum to Receive", "value": "4993.053524144108743743 WINSTON" },
+                { "label": "Uniswap fee", "value": "1%" },
+                { "label": "Beneficiary", "value": "0xD1fE635792C81ADB6E658810Da571Cc8F23909ac" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap then unwrap WETH to ETH - chain 11155111",
+      "rawTx": "0x02f9027183aa36a702843b9aca00843b9aca1e830563db943bfa4769fb09eefc5a80d6e87c3b9c650f7ae48e80b902445ae401dc000000000000000000000000000000000000000000000000000000006b0bee20000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000016000000000000000000000000000000000000000000000000000000000000000e404e45aaf0000000000000000000000001c7d4b196cb0c7b01d743fbc6116a902379c7238000000000000000000000000fff9976782d46cc05630d1f6ebab18b2324d6b1400000000000000000000000000000000000000000000000000000000000001f40000000000000000000000003bfa4769fb09eefc5a80d6e87c3b9c650f7ae48e00000000000000000000000000000000000000000000000000000000002c4d8200000000000000000000000000000000000000000000000000002d33c629ba25000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004449404b7c00000000000000000000000000000000000000000000000000002d33c629ba250000000000000000000000007a96b4d561df4b92e8f22b8c7426e32562cb8f1800000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0x7f0942ede54a0ce9076795128b397a91e31abb7d1d7c3635e94c2e51b029db21",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below before 2026-11-29 09:19:28Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-11-29 09:19:28Z" },
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "2.903426 USDC" },
+                { "label": "Minimum to Receive", "value": "0.000049700391205413 WETH" },
+                { "label": "Uniswap fee", "value": "0.05%" },
+                { "label": "Beneficiary", "value": "0x3bFA4769FB09eefC5a80d6E87c3B9C650f7Ae48E" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Unwrap WETH to ETH",
+              "fields": [
+                { "label": "Minimum to Unwrap", "value": "0.000049700391205413 ETH" },
+                { "label": "Recipient", "value": "0x7A96b4D561Df4B92E8f22B8c7426E32562Cb8F18" }
+              ],
+              "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0.000049700391205413 ETH, and send the ETH to 0x7A96b4D561Df4B92E8f22B8c7426E32562Cb8F18",
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap ETH sent with the call - chain 11155111",
+      "rawTx": "0x02f901d883aa36a7328459682f008459682f1283052710943bfa4769fb09eefc5a80d6e87c3b9c650f7ae48e87038d7ea4c68000b901a45ae401dc000000000000000000000000000000000000000000000000000000006b0af96000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000e404e45aaf000000000000000000000000fff9976782d46cc05630d1f6ebab18b2324d6b140000000000000000000000001c7d4b196cb0c7b01d743fbc6116a902379c723800000000000000000000000000000000000000000000000000000000000001f4000000000000000000000000f9f537848a21c4baebe200eb482f56d15ad59f0f00000000000000000000000000000000000000000000000000038d7ea4c6800000000000000000000000000000000000000000000000000000000000025f21ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xb94dfeb5154bc9c8d0e4435172f7adb1932dbcf87872645de3dc6e8ed9568fd5",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0.001 ETH and run every action below before 2026-11-28 15:55:12Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-11-28 15:55:12Z" },
+          { "label": "ETH Sent", "value": "0.001 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "0.001 WETH" },
+                { "label": "Minimum to Receive", "value": "39.789055 USDC" },
+                { "label": "Uniswap fee", "value": "0.05%" },
+                { "label": "Beneficiary", "value": "0xF9F537848a21C4BAeBe200eb482F56D15ad59f0f" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "description": "multicall, swap then unwrap WETH to ETH - chain 84532",
+      "rawTx": "0x02f9027183014a3482035a830f424083a7d8c083039b369494cc0aac535ccdb3c01d6787d6413c739ae12bc480b902445ae401dc000000000000000000000000000000000000000000000000000000006b0e4d57000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000016000000000000000000000000000000000000000000000000000000000000000e404e45aaf000000000000000000000000ba50cd2a20f6da35d788639e581bca8d0b5d4d5f00000000000000000000000042000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000bb800000000000000000000000094cc0aac535ccdb3c01d6787d6413c739ae12bc400000000000000000000000000000000000000000000000000000000001e846e000000000000000000000000000000000000000000000000001ac66100ea77e1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004449404b7c000000000000000000000000000000000000000000000000001ac66100ea77e100000000000000000000000071789918906951071c75dacc88d98d8ad7d9193600000000000000000000000000000000000000000000000000000000c0",
+      "txHash": "0xf9e357b9872edbb894ba06a2f9258cc60a8f3e4f32376e5da97a26bb053e42ee",
+      "expected": {
+        "intent": "Batch swap actions",
+        "interpolatedIntent": "Send 0 ETH and run every action below before 2026-12-01 04:30:15Z; if one action fails, the whole transaction reverts",
+        "owner": "Uniswap Labs",
+        "fields": [
+          { "label": "Deadline", "value": "2026-12-01 04:30:15Z" },
+          { "label": "ETH Sent", "value": "0 ETH" },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "swap",
+              "fields": [
+                { "label": "Send", "value": "1.999982 USDC" },
+                { "label": "Minimum to Receive", "value": "0.007536469323970529 WETH" },
+                { "label": "Uniswap fee", "value": "0.3%" },
+                { "label": "Beneficiary", "value": "0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4" }
+              ],
+              "owner": "Uniswap Labs"
+            }
+          },
+          {
+            "label": "Action",
+            "value": {
+              "intent": "Unwrap WETH to ETH",
+              "fields": [
+                { "label": "Minimum to Unwrap", "value": "0.007536469323970529 ETH" },
+                { "label": "Recipient", "value": "0x71789918906951071c75dacC88d98D8AD7D91936" }
+              ],
+              "interpolatedIntent": "Unwrap the WETH held by this contract, at least 0.007536469323970529 ETH, and send the ETH to 0x71789918906951071c75dacC88d98D8AD7D91936",
+              "owner": "Uniswap Labs"
+            }
+          }
         ]
       }
     }
