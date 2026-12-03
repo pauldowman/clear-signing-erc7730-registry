@@ -36,7 +36,7 @@
             "path": "onBehalfOf",
             "format": "addressName",
             "label": "Collateral recipient",
-            "params": { "types": ["eoa"], "sources": ["local", "ens"] },
+            "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] },
             "visible": "always"
           },
           { "label": "Referral Code", "path": "referralCode", "visible": "never" },
@@ -63,7 +63,7 @@
             "path": "onBehalfOf",
             "format": "addressName",
             "label": "For debt holder",
-            "params": { "types": ["eoa"], "sources": ["local", "ens"] },
+            "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] },
             "visible": "always"
           },
           { "label": "Pool", "path": "pool", "visible": "never" }
@@ -89,7 +89,7 @@
             "path": "to",
             "format": "addressName",
             "label": "To recipient",
-            "params": { "types": ["eoa"], "sources": ["local", "ens"] },
+            "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] },
             "visible": "always"
           },
           { "label": "Pool", "path": "pool", "visible": "never" }
@@ -115,7 +115,7 @@
             "path": "to",
             "format": "addressName",
             "label": "To recipient",
-            "params": { "types": ["eoa"], "sources": ["local", "ens"] },
+            "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] },
             "visible": "always"
           },
           { "label": "Deadline", "path": "deadline", "visible": "never" },
@@ -129,7 +129,7 @@
         "intent": "Borrow",
         "fields": [
           { "path": "amount", "format": "amount", "label": "Amount to borrow", "visible": "always" },
-          { "path": "@.from", "format": "addressName", "label": "Debtor", "params": { "types": ["eoa"], "sources": ["local", "ens"] } },
+          { "path": "@.from", "format": "addressName", "label": "Debtor", "params": { "types": ["eoa", "wallet"], "sources": ["local", "ens"] } },
           { "label": "Referral Code", "path": "referralCode", "visible": "never" },
           { "label": "Pool", "path": "pool", "visible": "never" }
         ]
