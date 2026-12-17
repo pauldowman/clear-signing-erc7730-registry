@@ -15,7 +15,7 @@
   },
   "metadata": {
     "owner": "Circle",
-    "contractName": "TokenMessengerV2",
+    "contractName": "Circle CCTP TokenMessengerV2",
     "info": { "url": "https://www.circle.com/", "deploymentDate": "2025-06-09T18:45:11Z" },
     "enums": {
       "cctpDomain": {
@@ -50,7 +50,8 @@
         "32": "Cronos",
         "33": "Plasma",
         "37": "X Layer"
-      }
+      },
+      "finality": { "1000": "fast", "2000": "standard" }
     }
   },
   "display": {
@@ -59,34 +60,35 @@
       "destination": { "label": "Destination", "format": "enum", "params": { "$ref": "$.metadata.enums.cctpDomain" } },
       "mintRecipient": { "label": "Mint recipient", "format": "raw" },
       "maxFee": { "label": "Max fee", "format": "tokenAmount", "params": { "tokenPath": "burnToken" } },
+      "finality": { "label": "Finality", "format": "enum", "params": { "$ref": "$.metadata.enums.finality" } },
       "destinationCaller": { "label": "Caller (0 = anyone)", "format": "raw" }
     },
     "formats": {
       "depositForBurn(uint256 amount, uint32 destinationDomain, bytes32 mintRecipient, address burnToken, bytes32 destinationCaller, uint256 maxFee, uint32 minFinalityThreshold)": {
         "intent": "Bridge via CCTP",
-        "interpolatedIntent": "Bridge {amount} to {destinationDomain}",
+        "interpolatedIntent": "Burn {amount} to mint to {mintRecipient} on {destinationDomain}",
         "fields": [
           { "path": "amount", "$ref": "$.display.definitions.burnAmount", "visible": "always" },
           { "path": "destinationDomain", "$ref": "$.display.definitions.destination", "visible": "always" },
           { "path": "mintRecipient", "$ref": "$.display.definitions.mintRecipient", "visible": "always" },
           { "path": "maxFee", "$ref": "$.display.definitions.maxFee", "visible": "always" },
+          { "path": "minFinalityThreshold", "$ref": "$.display.definitions.finality", "visible": "always" },
           { "path": "destinationCaller", "$ref": "$.display.definitions.destinationCaller", "visible": "always" },
-          { "path": "burnToken", "label": "Burn token", "visible": "never" },
-          { "path": "minFinalityThreshold", "label": "Min finality", "visible": "never" }
+          { "path": "burnToken", "label": "Burn token", "visible": "never" }
         ]
       },
       "depositForBurnWithHook(uint256 amount, uint32 destinationDomain, bytes32 mintRecipient, address burnToken, bytes32 destinationCaller, uint256 maxFee, uint32 minFinalityThreshold, bytes hookData)": {
         "intent": "Bridge via CCTP",
-        "interpolatedIntent": "Bridge {amount} to {destinationDomain}",
+        "interpolatedIntent": "Burn {amount} to mint to {mintRecipient} on {destinationDomain}",
         "fields": [
           { "path": "amount", "$ref": "$.display.definitions.burnAmount", "visible": "always" },
           { "path": "destinationDomain", "$ref": "$.display.definitions.destination", "visible": "always" },
           { "path": "mintRecipient", "$ref": "$.display.definitions.mintRecipient", "visible": "always" },
           { "path": "maxFee", "$ref": "$.display.definitions.maxFee", "visible": "always" },
+          { "path": "minFinalityThreshold", "$ref": "$.display.definitions.finality", "visible": "always" },
           { "path": "destinationCaller", "$ref": "$.display.definitions.destinationCaller", "visible": "always" },
           { "path": "hookData", "label": "Hook data", "format": "raw", "visible": "always" },
-          { "path": "burnToken", "label": "Burn token", "visible": "never" },
-          { "path": "minFinalityThreshold", "label": "Min finality", "visible": "never" }
+          { "path": "burnToken", "label": "Burn token", "visible": "never" }
         ]
       }
     }
